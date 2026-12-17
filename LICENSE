@@ -1,0 +1,13 @@
+Copyright (c) 2026 Myriad Ages. All rights reserved.
+
+This repository holds the public website of Tumbao (https://salsatiming.github.io/). It is published so that
+GitHub Pages can serve it. It is NOT open source.
+
+No permission is given to copy, modify, redistribute or reuse the texts, guides, charts, page design, screenshots or
+the web version of the app (the `app/` folder), in whole or in part, without written permission.
+Contact: myriadages.support@gmail.com
+
+Not covered by this notice, because they belong to others and keep their own licences:
+- the fonts in assets/fonts (SIL Open Font License / Apache License 2.0),
+- the Google Play badge (a trademark of Google LLC),
+- the recordings, fonts and icons credited inside the web version (see Credits in its settings).

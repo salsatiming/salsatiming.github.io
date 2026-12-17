@@ -93,7 +93,7 @@ const T = {
     ],
     privacy: 'Privacy policy', contact: 'Contact', web: 'Web version',
     tm: 'Google Play and the Google Play logo are trademarks of Google LLC.',
-    langLbl: 'Language',
+    langLbl: 'Language', rights: 'All rights reserved.',
   },
   es: {
     name: 'Español',
@@ -140,7 +140,7 @@ const T = {
     ],
     privacy: 'Política de privacidad (en inglés)', contact: 'Contacto', web: 'Versión web',
     tm: 'Google Play y el logotipo de Google Play son marcas de Google LLC.',
-    langLbl: 'Idioma',
+    langLbl: 'Idioma', rights: 'Todos los derechos reservados.',
   },
   fr: {
     name: 'Français',
@@ -187,7 +187,7 @@ const T = {
     ],
     privacy: 'Politique de confidentialité (en anglais)', contact: 'Contact', web: 'Version web',
     tm: 'Google Play et le logo Google Play sont des marques de Google LLC.',
-    langLbl: 'Langue',
+    langLbl: 'Langue', rights: 'Tous droits réservés.',
   },
 };
 
@@ -276,7 +276,7 @@ function foot(l, u) {
   const t = T[l];
   return `<footer>
   <p>${hubLink(l, u)} · <a href="${u}app/">${esc(t.web)}</a> · <a href="${u}privacy.html">${esc(t.privacy)}</a> · ${esc(t.contact)}: <a href="mailto:${EMAIL}">${EMAIL}</a></p>
-  <p class="tm">${esc(t.tm)}</p>
+  <p class="tm">© 2026 Myriad Ages. ${esc(t.rights)} ${esc(t.tm)}</p>
 </footer>
 ${CF_BEACON}</body>
 </html>
@@ -546,7 +546,10 @@ ${groups.map(p => LANGS.map(l => `  <url>\n    <loc>${SITE + p[l]}</loc>\n    <l
 </urlset>
 `);
 // robots.txt only counts at the top of a domain, so it starts working once the site is on its own domain.
-write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+// Everything is open to search engines and to AI assistants' crawlers (Matteo, 17 Dec 2026: he wants them to be able
+// to read and recommend the site). They are named so that nobody has to guess; `*` already covers them.
+const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Bingbot', 'Googlebot', 'Applebot', 'DuckAssistBot', 'meta-externalagent', 'MistralAI-User'];
+write('robots.txt', `User-agent: *\nAllow: /\n\n${AI_BOTS.map(b => 'User-agent: ' + b).join('\n')}\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 
 // llms.txt: a plain summary for AI assistants and search tools that read it (llmstxt.org).
 const e = T.en;
