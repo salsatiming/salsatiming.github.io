@@ -1,4 +1,4 @@
-// The basic steps page (17 Dec 2026, Matteo chose "our own basics page"). Same shape as a guide in guides2.js.
+// The basic steps page. Same shape as a guide in guides2.js.
 // Only what the sources state: the forward and back basic foot by foot (Dance Vision), the side and back basics by
 // direction (Salsa Vida, The Dance Dojo), the right turn without a foot-by-foot breakdown because teachers differ.
 // More moves: we link to Salsa Yo, we do not copy it (all rights reserved).

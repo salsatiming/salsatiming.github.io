@@ -1,4 +1,4 @@
-// Plain-words pass (17 Dec 2026, Matteo: simpler language, keep the best ideas of the sites that rank).
+// Plain-words versions of the guide texts.
 // For the guides listed here, `lede` and `blocks` REPLACE the ones in guides.js / guides2.js; titles, addresses,
 // answers and questions stay where they were. Edit the wording here.
 // House style: short sentences, talk to "you", say what a thing sounds like before naming it, admit what is hard.
