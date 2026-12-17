@@ -33,7 +33,7 @@ const SITE = 'https://salsatiming.github.io/';
 // property, which is verified with a DNS record instead.
 const GOOGLE_VERIFY = '01O83h9JarcD9pUh4DwDqVNGx_qNes5pgRuv30nkUMs';
 // Set to true on the day Tumbao is public on Google Play: the badge becomes a link to the store page.
-// Cloudflare Web Analytics (Matteo's choice, 17 Dec 2026): counts visits to the website pages, no cookies. The token is
+// Cloudflare Web Analytics: counts visits to the website pages, no cookies. The token is
 // public. Empty = no counter. It is NOT added to app/ (the web version) or to privacy.html, and never to the store app.
 const CF_TOKEN = '5a7bea1e0dc9434fbf7899dbb18aad60';
 const CF_BEACON = CF_TOKEN ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CF_TOKEN}"}'></script>\n` : '';
@@ -546,8 +546,8 @@ ${groups.map(p => LANGS.map(l => `  <url>\n    <loc>${SITE + p[l]}</loc>\n    <l
 </urlset>
 `);
 // robots.txt only counts at the top of a domain, so it starts working once the site is on its own domain.
-// Everything is open to search engines and to AI assistants' crawlers (Matteo, 17 Dec 2026: he wants them to be able
-// to read and recommend the site). Kept to the simplest possible file: a list naming each bot under one Allow was tried
+// Everything is open to search engines and to AI assistants' crawlers, so that they can
+// read and recommend the site. Kept to the simplest possible file: a list naming each bot under one Allow was tried
 // the same day, and Gemini then refused the site with GOOGLE_EXTENDED_OPT_OUT (cause unproven), so no bot is named.
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 
