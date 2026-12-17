@@ -271,8 +271,7 @@ const hubLink = (l, u) => `<a href="${u}${hubPath(l)}">${esc(GT[l].all)}</a>`;
 function foot(l, u) {
   const t = T[l];
   return `<footer>
-  <p><b>${hubLink(l, u)}:</b> ${guideLinks(l, u).join(' · ')}</p>
-  <p><a href="${u}app/">${esc(t.web)}</a> · <a href="${u}privacy.html">${esc(t.privacy)}</a> · ${esc(t.contact)}: <a href="mailto:${EMAIL}">${EMAIL}</a></p>
+  <p>${hubLink(l, u)} · <a href="${u}app/">${esc(t.web)}</a> · <a href="${u}privacy.html">${esc(t.privacy)}</a> · ${esc(t.contact)}: <a href="mailto:${EMAIL}">${EMAIL}</a></p>
   <p class="tm">${esc(t.tm)}</p>
 </footer>
 </body>
@@ -320,6 +319,7 @@ function page(l) {
       <a class="plaque" href="${u}app/">${ico('play')}<span>${esc(t.tryWeb)}</span></a>
     </div>
     <p class="note">${esc(t.tryNote)}</p>
+    <p class="herog"><a href="${u}${hubPath(l)}">${esc(GT[l].hubH1)} <span aria-hidden="true">→</span></a></p>
   </div>
   <div class="phone">${shots[0]}</div>
 </section>
