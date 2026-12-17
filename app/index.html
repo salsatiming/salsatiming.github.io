@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Tumbao. Copyright (c) 2026 Myriad Ages. All rights reserved. Not open source: do not copy or redistribute. Third-party sounds, fonts and icons keep their own licences (see Credits in the app). -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -1044,7 +1045,7 @@ const SONGS = (() => {
   };
   const PERC = {clave:true, cowbell:0, congas:2, timbales:2, guiro:true, maracas:true};
   const END = [0, 3, 6, 8], CLAVE23 = [2, 4, 8, 11, 14], CLAVE32 = [0, 3, 6, 10, 12];
-  return [
+  const list = [
     song({ title:'Mango Maduro', blurb:'Bright and steady, three chords all the way. The place to start.', bpm:180, key:0, prog:0, flip:0,
       like:[['Échale Salsita','Septeto Nacional'], ['De Camino a la Vereda','Buena Vista Social Club'], ['Qué Bueno Baila Usted','Benny Moré']],
       parts:{clave:0, piano:0, bass:0, guiro:0, maracas:0}, everywhere:1,
@@ -1053,42 +1054,13 @@ const SONGS = (() => {
               riff(32, '3:u5:2 6:u5 7:u7:3 11:u9:2 14:u5:2 18:12 20:12 22:9 23:11:3 27:12:2 30:9:2') ] }, (V, M, X, H, R, G) => [
       sec('Intro', 2, {clave:0, piano:G}), sec('Verse', 8, V), sec('Break', 1, M, [0]), sec('Montuno', 8, M), sec('Mambo', 4, R(0)),
       sec('Montuno', 8, M), sec('Break', 1, M, [0, 3, 6]), sec('Montuno', 8, M), sec('Mambo', 4, R(1)), sec('Ending', 1, M, END) ]),
-    song({ title:'Noche en el Malecón', blurb:'Slower and romantic, in a minor key. A long verse, and new chords when the montuno starts.', bpm:165, key:9, prog:11, flip:0,
-      like:[['Lágrimas Negras','Trío Matamoros'], ['Pasaporte','Havana D\'Primera'], ['La Vida Es un Sueño','Arsenio Rodríguez']],
-      parts:{clave:0, piano:1, bass:1, guiro:0, maracas:0}, verse:{timbales:0},
-      guajeo:guajeo(32, '0:12 2:c 3:7 5:c 7:8 9:c 11:5 13:c 15:11 16:11 18:c 19:14 21:c 23:12 25:c 27:7 29:c 31:12'),
-      riffs:[ riff(32, '2:12:2 4:15:3 7:17:4 12:20:2 14:17:2 16:19:3 20:17:2 22:14 23:12:5') ] }, (V, M, X, H, R, G) => [
-      sec('Intro', 2, {clave:0, piano:1, bass:1}, null, 10), sec('Verse', 12, V), sec('Break', 1, M, [0]), sec('Montuno', 8, M, null, 10), sec('Mambo', 4, R(0), null, 10),
-      sec('Piano and bass', 2, {clave:0, guiro:0, piano:G, bass:1}, null, 10), sec('Montuno', 8, M, null, 10), sec('Mambo', 4, R(0), null, 10), sec('Ending', 1, M, [0, 4, 8], 10) ]),
-    song({ title:'Rumbón de Esquina', blurb:'Fast and hard on two chords, clave in 3-2. Three breaks to catch you out.', bpm:205, key:5, prog:2, flip:1,
-      like:[['Échale Limón','NG La Banda'], ['Burundanga','Celia Cruz & La Sonora Matancera'], ['Bonito y Sabroso','Benny Moré']],
-      parts:{clave:0, piano:0, bass:0, guiro:1, maracas:0}, everywhere:1,
-      guajeo:guajeo(32, '1:c 3:4 5:c 7:7 8:7 10:c 11:11 13:c 15:14 17:c 19:11 21:c 23:12 24:12 26:c 27:16 29:c 31:12'),
-      riffs:[ riff(32, '0:4 3:7:2 6:4 7:7:3 10:11 12:7:2 16:11 19:7:2 22:11 23:12:3 26:12 28:7:2') ] }, (V, M, X, H, R) => [
-      sec('Intro', 2, {clave:0, congas:1, timbales:0}), sec('Verse', 6, V), sec('Montuno', 8, M), sec('Break', 1, M, [0, 3, 6]), sec('Mambo', 4, R(0)),
-      sec('Montuno', 8, M), sec('Break', 1, M, [0]), sec('Percussion', 4, PERC), sec('Mambo', 4, H(0)), sec('Montuno', 6, M), sec('Break', 1, M, CLAVE32), sec('Montuno', 4, M), sec('Ending', 1, M, CLAVE32) ]),
-    song({ title:'Sol de Santiago', blurb:'Cuban flavour at a medium pace. The bass drops out twice for a presión.', bpm:185, key:10, prog:5, flip:0,
-      like:[['Me Dicen Cuba','Havana D\'Primera'], ['La Bruja','NG La Banda'], ['Y Qué Tú Quieres Que Te Den','Adalberto Álvarez y su Son']],
-      parts:{clave:1, piano:1, bass:1, guiro:0, maracas:0},
-      guajeo:guajeo(32, '0:5 2:c 3:9 5:c 7:11 9:c 11:7 13:c 15:4 16:4 18:c 19:7 21:c 23:4 25:c 27:0 29:c 31:2'),
-      riffs:[ riff(32, '1:14 2:17 3:21:2 5:17 7:19:3 11:14:2 14:11:2 16:12:2 19:16:2 22:19 23:16:3') ] }, (V, M, X, H, R) => [
-      sec('Intro', 2, {clave:1, piano:1, bass:1}), sec('Verse', 8, V), sec('Montuno', 8, M, null, 4), sec('Presión', 2, X, null, 4), sec('Montuno', 6, M, null, 4),
-      sec('Mambo', 4, R(0), null, 4), sec('Presión', 4, X, null, 4), sec('Montuno', 8, M, null, 4), sec('Ending', 1, M, [0, 3, 6, 7, 8], 4) ]),
-    // close to son: no timbales, one conga, the tres-style guajeo and the tresillo bass; the bongo player moves to the bell for the montuno
-    song({ title:'Café con Clave', blurb:'Slow and minor, close to son, clave in 3-2. The intro has only clave and bass.', bpm:150, key:2, prog:9, flip:1,
-      like:[['Chan Chan','Buena Vista Social Club'], ['El Carretero','Buena Vista Social Club'], ['Son de la Loma','Trío Matamoros']],
-      parts:{clave:0, piano:3, bass:3, guiro:0, maracas:1, congas:1, timbales:false},
-      riffs:[ riff(32, '2:u7:2 4:u10:2 7:u8:3 11:u7:4 18:u12:2 20:u10:2 23:u8:3 27:u11:2 30:u7:2') ] }, (V, M, X, H, R) => [
-      sec('Intro', 4, {clave:0, bass:3}), sec('Verse', 8, V), sec('Montuno', 8, M), sec('Mambo', 4, R(0)), sec('Montuno', 6, M),
-      sec('Break', 1, M, [0, 3, 6]), sec('Montuno', 6, M), sec('Ending', 1, M, [0, 6, 8]) ]),
-    song({ title:'Fuego en el Barrio', blurb:'Minor and brassy on two chords. The horns open the song and come back for two mambos.', bpm:192, key:4, prog:3, flip:0,
-      like:[['Llegó Van Van','Los Van Van'], ['Esto Te Pone la Cabeza Mala','Los Van Van'], ['Que Palo Es Ese','Los Van Van']],
-      parts:{clave:false, piano:0, bass:1, guiro:false, maracas:0}, everywhere:1,
-      guajeo:guajeo(32, '0:12 2:c 3:7 5:c 7:11 9:c 11:14 13:c 15:11 16:14 18:c 19:11 21:c 23:12 25:c 27:7 29:c 31:12'),
-      riffs:[ riff(32, '0:u0 2:u3 3:u7:2 6:u3 7:u2:3 10:14 11:11:2 14:14:2 16:u2 18:u-1 19:u2:2 22:u-1 23:u0:3 26:15 27:12:2 30:7:2') ] }, (V, M, X, H, R, G) => [
-      sec('Intro', 4, {clave:0, piano:G, bass:1, horns:2}), sec('Verse', 6, V), sec('Montuno', 8, M), sec('Mambo', 4, H(1)), sec('Montuno', 8, M),
-      sec('Break', 1, M, CLAVE23), sec('Mambo', 6, R(0)), sec('Montuno', 8, M), sec('Ending', 1, M, CLAVE23) ]),
   ];
+  // The songs that come with the unlock. The web build (TUMBAO_WEB=1, src/build.js) cuts everything between the two
+  // marker lines out of the file and keeps only each title, blurb, tempo and key for the locked cards, so the paid
+  // arrangements are not on the website at all. Keep `title, blurb, bpm, key, prog, flip` together, in that order.
+  for (const o of [{title:'Noche en el Malecón', blurb:'Slower and romantic, in a minor key. A long verse, and new chords when the montuno starts.', bpm:165, key:9, prog:11, flip:0}, {title:'Rumbón de Esquina', blurb:'Fast and hard on two chords, clave in 3-2. Three breaks to catch you out.', bpm:205, key:5, prog:2, flip:1}, {title:'Sol de Santiago', blurb:'Cuban flavour at a medium pace. The bass drops out twice for a presión.', bpm:185, key:10, prog:5, flip:0}, {title:'Café con Clave', blurb:'Slow and minor, close to son, clave in 3-2. The intro has only clave and bass.', bpm:150, key:2, prog:9, flip:1}, {title:'Fuego en el Barrio', blurb:'Minor and brassy on two chords. The horns open the song and come back for two mambos.', bpm:192, key:4, prog:3, flip:0}]) list.push(Object.assign({}, list[0], o, {like: []}));
+  
+  return list;
 })();
 
 // Parked for now: only salsa is offered. Remove a name from this list to bring that style back.
@@ -1103,13 +1075,13 @@ const FEELS = [
     set:{clave:0, cowbell:0, congas:2, timbales:2, guiro:0, maracas:0, piano:0, bass:0}},
   {id:'dura', name:'Salsa dura', bpm:200, prog:1,
     desc:'Hard-driving salsa: faster, in a minor key, the full band with the horns punching on the clave and the timbales on the mambo bell.',
-    set:{clave:0, cowbell:0, congas:2, timbales:2, guiro:0, maracas:0, piano:0, bass:0, horns:0}},
+    set:{}},
   {id:'son', name:'Son montuno', bpm:150, prog:2,
     desc:'A lighter, older sound at a slower tempo: bongos on the martillo, maracas, one conga and no bells. The piano picks out the chords one note at a time, as a tres would, and the bass plays 1, 2-and and 4.',
-    set:{clave:0, bongos:0, congas:1, maracas:1, piano:3, bass:3}},
+    set:{}},
   {id:'timba', name:'Timba feel', bpm:190, prog:6,
     desc:'Rumba clave, both bells, two congas, the busier piano and a bass that also hits the downbeat, over a minor progression.',
-    set:{clave:1, cowbell:0, congas:2, timbales:2, guiro:0, maracas:0, piano:1, bass:1}},
+    set:{}},
 ];
 // Chord progressions: [semitones above the key, 'M' | 'm'], each entry lasts half a bar.
 const rep = (chords, n) => chords.flatMap(c => Array(n).fill(c));
@@ -3060,7 +3032,7 @@ const GATED = !!IAP || FAKE_IAP || WEB_DEMO;
 const LOCK = '<svg class="lockico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>';
 let price = '', iapBusy = false;
 if (FAKE_IAP) price = '£2.99';   // the pretend store shows the planned UK price
-function isUnlocked() { return !GATED || !!state.unlocked; }
+function isUnlocked() { return !WEB_DEMO && (!GATED || !!state.unlocked); }   // the web version can never be unlocked: its file does not hold the paid songs
 function setUnlocked(on) {
   on = !!on; if (!!state.unlocked === on) return; state.unlocked = on;
   if (!on && state.songId > 0) state.songId = 0;

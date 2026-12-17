@@ -1,5 +1,7 @@
 # Tumbao website
 
+> Copyright (c) 2026 Myriad Ages. All rights reserved. This repository is public only so that GitHub Pages can serve the site. It is not open source: see [LICENSE](LICENSE).
+
 Served by GitHub Pages at https://salsatiming.github.io/ from the branch `main`, folder root.
 Moved here on 17 Dec 2026 from `matteosch57-prog.github.io/tumbao-site/`. That old site only forwards visitors here
 and keeps the privacy policy at its old address, which the store listings may still link to.
