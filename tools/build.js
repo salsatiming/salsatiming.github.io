@@ -203,11 +203,11 @@ const guidePath = (g, l) => dir(l) + g[l].slug + '/';
 const hubPath = l => dir(l) + GT[l].hubSlug + '/';
 // "Hear it": a link that opens the web version with only the chart's instruments and the count switched on.
 function hearLink(keys, l, u) {
-  const band = [], pat = []; let clave = '';
+  const band = [], pat = []; let clave = '23';   // the charts are written in 2-3 unless a row says 3-2
   for (const k of keys) { const h = HEAR[k]; if (!h || band.includes(h[0])) continue; band.push(h[0]); pat.push(h[0] + '.' + h[1]); if (h[2]) clave = h[2]; }
   if (!band.length) return '';
   if (!band.includes('count')) band.push('count');
-  return `<a class="hear" rel="nofollow" href="${u}app/?band=${band.join(',')}&amp;pat=${pat.join(',')}${clave ? '&amp;clave=' + clave : ''}&amp;lang=${l}">${ico('play')}<span>${esc(GT[l].hear)}</span></a>`;
+  return `<a class="hear" rel="nofollow" href="${u}app/?band=${band.join(',')}&amp;pat=${pat.join(',')}&amp;clave=${clave}&amp;lang=${l}">${ico('play')}<span>${esc(GT[l].hear)}</span></a>`;
 }
 const chart = (keys, l, u) => `<div class="chart">${keys.map(k => gridRow(ROW[l][k], PAT[k], true)).join('')}${hearLink(keys, l, u)}</div>`;
 // Glossary entries whose last sentence only makes sense inside the app.
