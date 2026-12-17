@@ -4,13 +4,16 @@
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
 const G1 = require('./guides.js'), G2 = require('./guides2.js');
-const { PAT, ROW } = G1, { EXTRA, ORDER, HEAR } = G2;
+const S = require('./steps.js');   // the basic steps page
+const { PAT, ROW } = G1, { HEAR } = G2;
+const EXTRA = { ...G2.EXTRA, steps: S.STEPS_EXTRA };
+const ORDER = G2.ORDER.slice(0, 1).concat('steps', G2.ORDER.slice(1));   // right after "How salsa is counted"
 // The app's own texts (instrument descriptions, song sections, glossary): node-free copy made by tools/pull-app-texts.py.
 const APP = require('./app-texts.json');
 const P = require('./plain.js');   // the plain-words texts: they replace the wording of guides.js and guides2.js
-const SRC = { ...G1.SRC, ...G2.SRC2, ...P.SRC3 };
+const SRC = { ...G1.SRC, ...G2.SRC2, ...P.SRC3, ...S.SRC4 };
 const GT = Object.fromEntries(['en', 'es', 'fr'].map(l => [l, { ...G1.GT[l], ...G2.GT2[l] }]));
-const GUIDES = ORDER.map(id => G1.GUIDES.concat(G2.MORE).find(g => g.id === id));
+const GUIDES = ORDER.map(id => G1.GUIDES.concat(G2.MORE, S.STEPS).find(g => g.id === id));
 for (const g of GUIDES) {
   g.src = g.src.concat((P.MORE_SRC[g.id] || []).filter(k => !g.src.includes(k)));
   for (const l of ['en', 'es', 'fr']) {
