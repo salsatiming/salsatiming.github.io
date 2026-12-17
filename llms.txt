@@ -1,10 +1,10 @@
 # Tumbao
 
-> Tumbao is a salsa rhythm trainer app for Android (iPhone later) and a free web version. It plays a salsa band you can take apart (clave, congas, bongó and bell, timbales, güiro, maracas, bass, piano montuno, trumpets) with a voice counting the dancer's 1 to 8, and has lessons that measure how many milliseconds early or late each tap is.
+> Tumbao is a salsa rhythm trainer app for Android (iPhone later) and a free web version. It plays a salsa band you can take apart (clave, congas, bongó and bell, timbales, güiro, maracas, bass, piano montuno, trumpets and trombones) with a voice counting the dancer's 1 to 8, and has lessons that measure how many milliseconds early or late each tap is.
 
 Good for: salsa dancers learning to hear the 1 and the clave, conga and bongo players, Latin and Cuban music students, and teachers who need a steady band for class. Interface and count voice in English, Spanish and French. Works offline, no ads, no account, no tracking.
 
-Price: free download with free play, the first song and level 1 of every lesson. One in-app purchase (£2.99 / €2.99, no subscription) unlocks all six songs, every lesson level, three more feels and saved line-ups.
+Price: free download with free play, the first song and level 1 of every lesson. One in-app purchase (£2.99 / €2.99, no subscription) unlocks all six songs, every lesson level, three more feels, saved line-ups and a builder for your own song.
 
 Availability: Android app coming soon to Google Play (package app.tumbao.trainer). Web version (free part): https://salsatiming.github.io/app/
 

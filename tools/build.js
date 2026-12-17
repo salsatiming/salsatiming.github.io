@@ -7,9 +7,18 @@ const G1 = require('./guides.js'), G2 = require('./guides2.js');
 const { PAT, ROW } = G1, { EXTRA, ORDER, HEAR } = G2;
 // The app's own texts (instrument descriptions, song sections, glossary): node-free copy made by tools/pull-app-texts.py.
 const APP = require('./app-texts.json');
-const SRC = { ...G1.SRC, ...G2.SRC2 };
+const P = require('./plain.js');   // the plain-words texts: they replace the wording of guides.js and guides2.js
+const SRC = { ...G1.SRC, ...G2.SRC2, ...P.SRC3 };
 const GT = Object.fromEntries(['en', 'es', 'fr'].map(l => [l, { ...G1.GT[l], ...G2.GT2[l] }]));
 const GUIDES = ORDER.map(id => G1.GUIDES.concat(G2.MORE).find(g => g.id === id));
+for (const g of GUIDES) {
+  g.src = g.src.concat((P.MORE_SRC[g.id] || []).filter(k => !g.src.includes(k)));
+  for (const l of ['en', 'es', 'fr']) {
+    if (P.PLAIN[g.id]) Object.assign(g[l], P.PLAIN[g.id][l]);
+    const a = P.ADD[g.id] && P.ADD[g.id][l];
+    if (a) { if (a.lede) g[l].lede = a.lede; g[l].blocks = (a.first || []).concat(g[l].blocks, a.last || []); }
+  }
+}
 for (const g of GUIDES) for (const k of g.src) if (!SRC[k]) throw new Error('unknown source ' + k + ' in guide ' + g.id);
 
 // ---- settings ------------------------------------------------------------------------------------------------
@@ -44,7 +53,7 @@ const T = {
     shotAlt: ['Free play: the count fan and the instruments of the band', 'An instrument opened: the conga tumbao, stroke by stroke', 'A song playing: the montuno section, with what to listen for', 'The lessons, with levels and stars', 'A lesson: tap with the count and see how many milliseconds early or late you were'],
     featH: 'What’s inside',
     feats: [
-      ['Free play', 'Build the band, one part at a time', 'Clave, congas, bongó and bell, timbales, güiro, maracas, bass, piano montuno and trumpets. Mute or solo any of them, open it to see every stroke of its pattern, and set your own tempo, key and chords. Clave in 2-3 or 3-2, and dance timing On1 or On2.'],
+      ['Free play', 'Build the band, one part at a time', 'Clave, congas, bongó and bell, timbales, güiro, maracas, bass, piano montuno, trumpets and trombones. Mute or solo any of them, open it to see every stroke of its pattern, and set your own tempo, key and chords. Clave in 2-3 or 3-2, and dance timing On1 or On2.'],
       ['Songs', 'Six songs to dance and count to', 'Arrangements written for the app, each with its own tempo, key and sections: verse, montuno, mambo, breaks and an ending. The screen always shows which section you are in and which count you are on.'],
       ['Lessons', 'Tap along and see your timing', 'Six lessons: Meet the band, Keep the beat, Clap the clave, Find the 1, Train your ear and A whole song. Tumbao tells you how many milliseconds early or late each tap was, so you know whether you rush or drag.'],
       ['Big count', 'The count, full screen', 'Put the stained-glass count fan on the whole screen for a class, a practice or the dance floor.'],
@@ -59,7 +68,7 @@ const T = {
     freeH: 'Free to start, one payment for the rest',
     freeCol: 'Free', fullCol: 'Full version',
     freeList: ['Free play with the salsa feel', 'The first song', 'Level 1 of every lesson', 'All three languages and count voices'],
-    fullList: ['All six songs, plus songs added in updates', 'Every level of every lesson', 'Salsa dura, son montuno and timba feels', 'Save your own line-ups'],
+    fullList: ['All six songs, plus songs added in updates', 'Every level of every lesson', 'Salsa dura, son montuno and timba feels', 'Save your own line-ups', 'My song: build your own song, section by section'],
     priceNote: 'The full version is a one-time in-app purchase (£2.99 or €2.99). No subscription, no ads, no account, no tracking.',
     trustH: 'Made with care',
     trust: [
@@ -91,7 +100,7 @@ const T = {
     shotAlt: ['Práctica libre: el abanico del conteo y los instrumentos de la banda', 'Un instrumento abierto: el tumbao de las congas, golpe a golpe', 'Una canción sonando: el montuno, con lo que hay que escuchar', 'Las lecciones, con niveles y estrellas', 'Una lección: toca con el conteo y mira cuántos milisegundos te adelantas o te atrasas'],
     featH: 'Qué trae',
     feats: [
-      ['Práctica libre', 'Arma la banda parte por parte', 'Clave, congas, bongó y campana, timbales, güiro, maracas, bajo, montuno de piano y trompetas. Silencia o deja solo cualquiera, ábrelo para ver cada golpe de su patrón y elige tempo, tonalidad y acordes. Clave en 2-3 o 3-2, y el baile en On1 u On2.'],
+      ['Práctica libre', 'Arma la banda parte por parte', 'Clave, congas, bongó y campana, timbales, güiro, maracas, bajo, montuno de piano, trompetas y trombones. Silencia o deja solo cualquiera, ábrelo para ver cada golpe de su patrón y elige tempo, tonalidad y acordes. Clave en 2-3 o 3-2, y el baile en On1 u On2.'],
       ['Canciones', 'Seis canciones para bailar y contar', 'Arreglos hechos para la app, cada uno con su tempo, su tonalidad y sus secciones: verso, montuno, mambo, cortes y final. La pantalla siempre muestra en qué sección estás y en qué tiempo vas.'],
       ['Lecciones', 'Toca al ritmo y mira tu tiempo', 'Seis lecciones: Conoce la banda, Mantén el pulso, Toca la clave, Encuentra el 1, Entrena el oído y Una canción entera. Tumbao te dice cuántos milisegundos te adelantas o te atrasas en cada toque.'],
       ['Conteo grande', 'El conteo a pantalla completa', 'Pon el abanico del conteo en toda la pantalla para una clase, un ensayo o la pista de baile.'],
@@ -106,7 +115,7 @@ const T = {
     freeH: 'Gratis para empezar, un solo pago para el resto',
     freeCol: 'Gratis', fullCol: 'Versión completa',
     freeList: ['Práctica libre con el aire de salsa', 'La primera canción', 'El nivel 1 de cada lección', 'Los tres idiomas y las voces del conteo'],
-    fullList: ['Las seis canciones y las que lleguen con las actualizaciones', 'Todos los niveles de todas las lecciones', 'Los aires salsa dura, son montuno y timba', 'Guardar tus propias formaciones'],
+    fullList: ['Las seis canciones y las que lleguen con las actualizaciones', 'Todos los niveles de todas las lecciones', 'Los aires salsa dura, son montuno y timba', 'Guardar tus propias formaciones', 'Mi canción: arma tu propia canción, sección por sección'],
     priceNote: 'La versión completa es una compra única dentro de la app (2,99 € o 2,99 £). Sin suscripción, sin anuncios, sin cuenta y sin rastreo.',
     trustH: 'Hecha con cuidado',
     trust: [
@@ -138,7 +147,7 @@ const T = {
     shotAlt: ['Jeu libre : l’éventail du décompte et les instruments de l’orchestre', 'Un instrument ouvert : le tumbao des congas, coup par coup', 'Une chanson en cours : le montuno, avec ce qu’il faut écouter', 'Les leçons, avec niveaux et étoiles', 'Une leçon : frappez avec le décompte et voyez de combien de millisecondes vous étiez en avance ou en retard'],
     featH: 'Ce qu’il y a dedans',
     feats: [
-      ['Jeu libre', 'Montez l’orchestre, une partie à la fois', 'Clave, congas, bongos et cloche, timbales, güiro, maracas, basse, montuno au piano et trompettes. Coupez ou isolez n’importe lequel, ouvrez-le pour voir chaque coup de son motif, et choisissez tempo, tonalité et accords. Clave en 2-3 ou 3-2, et la danse en On1 ou On2.'],
+      ['Jeu libre', 'Montez l’orchestre, une partie à la fois', 'Clave, congas, bongos et cloche, timbales, güiro, maracas, basse, montuno au piano, trompettes et trombones. Coupez ou isolez n’importe lequel, ouvrez-le pour voir chaque coup de son motif, et choisissez tempo, tonalité et accords. Clave en 2-3 ou 3-2, et la danse en On1 ou On2.'],
       ['Chansons', 'Six chansons pour danser et compter', 'Des arrangements écrits pour l’appli, chacun avec son tempo, sa tonalité et ses parties : couplet, montuno, mambo, breaks et fin. L’écran montre toujours dans quelle partie vous êtes et sur quel temps.'],
       ['Leçons', 'Frappez en rythme et voyez votre timing', 'Six leçons : Rencontrez l’orchestre, Garder le tempo, Frappez la clave, Trouvez le 1, Entraînez votre oreille et Une chanson entière. Tumbao vous dit de combien de millisecondes chaque frappe était en avance ou en retard.'],
       ['Grand décompte', 'Le décompte en plein écran', 'Affichez l’éventail du décompte sur tout l’écran pour un cours, une répétition ou la piste de danse.'],
@@ -153,7 +162,7 @@ const T = {
     freeH: 'Gratuit pour commencer, un seul paiement pour le reste',
     freeCol: 'Gratuit', fullCol: 'Version complète',
     freeList: ['Le jeu libre avec l’ambiance salsa', 'La première chanson', 'Le niveau 1 de chaque leçon', 'Les trois langues et les voix du décompte'],
-    fullList: ['Les six chansons, et celles qui arrivent avec les mises à jour', 'Tous les niveaux de toutes les leçons', 'Les ambiances salsa dura, son montuno et timba', 'Enregistrer vos propres formations'],
+    fullList: ['Les six chansons, et celles qui arrivent avec les mises à jour', 'Tous les niveaux de toutes les leçons', 'Les ambiances salsa dura, son montuno et timba', 'Enregistrer vos propres formations', 'Ma chanson : composez votre propre chanson, partie par partie'],
     priceNote: 'La version complète est un achat unique dans l’appli (2,99 € ou 2,99 £). Sans abonnement, sans pub, sans compte et sans pistage.',
     trustH: 'Fait avec soin',
     trust: [
@@ -249,6 +258,7 @@ ${LANGS.map(k => `<link rel="alternate" hreflang="${k}" href="${SITE + alts[k]}"
 <body>
 <header class="bar">
   <a class="brand" href="${u}${dir(l) || './'}"><img src="${u}assets/icon-192.png" alt="" width="40" height="40"><span>Tumbao</span></a>
+  <a class="navg" href="${u}${hubPath(l)}">${esc(GT[l].guides)}</a>
   <nav class="langs" aria-label="${esc(T[l].langLbl)}">${LANGS.map(k => k === l ? `<b aria-current="page" lang="${k}">${k.toUpperCase()}</b>` : `<a href="${u}${alts[k] || './'}" hreflang="${k}" lang="${k}" title="${T[k].name}">${k.toUpperCase()}</a>`).join('')}</nav>
 </header>
 `;
@@ -381,6 +391,8 @@ function guidePage(g, l) {
     : b.p ? `<p>${esc(b.p)}</p>`
     : b.ul ? `<ul>${b.ul.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`
     : b.ol ? `<ol>${b.ol.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`
+    : b.table ? `<div class="tbl"><table><thead><tr>${b.table[0].map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${b.table.slice(1).map(r => `<tr>${r.map((c, j) => j ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`
+    : b.see ? `<p class="see"><b>${esc(P.SEE[l])}:</b> ${b.see.map(id => { const o = GUIDES.find(x => x.id === id); return `<a href="${u}${guidePath(o, l)}">${esc(o[l].nav)}</a>`; }).join(' · ')}</p>`
     : b.inst ? instBlock(b.inst)
     : b.sec ? secBlock(b.sec)
     : b.gloss ? glossBlock()
@@ -533,11 +545,11 @@ write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 const e = T.en;
 write('llms.txt', `# Tumbao
 
-> Tumbao is a salsa rhythm trainer app for Android (iPhone later) and a free web version. It plays a salsa band you can take apart (clave, congas, bongó and bell, timbales, güiro, maracas, bass, piano montuno, trumpets) with a voice counting the dancer's 1 to 8, and has lessons that measure how many milliseconds early or late each tap is.
+> Tumbao is a salsa rhythm trainer app for Android (iPhone later) and a free web version. It plays a salsa band you can take apart (clave, congas, bongó and bell, timbales, güiro, maracas, bass, piano montuno, trumpets and trombones) with a voice counting the dancer's 1 to 8, and has lessons that measure how many milliseconds early or late each tap is.
 
 Good for: salsa dancers learning to hear the 1 and the clave, conga and bongo players, Latin and Cuban music students, and teachers who need a steady band for class. Interface and count voice in English, Spanish and French. Works offline, no ads, no account, no tracking.
 
-Price: free download with free play, the first song and level 1 of every lesson. One in-app purchase (£2.99 / €2.99, no subscription) unlocks all six songs, every lesson level, three more feels and saved line-ups.
+Price: free download with free play, the first song and level 1 of every lesson. One in-app purchase (£2.99 / €2.99, no subscription) unlocks all six songs, every lesson level, three more feels, saved line-ups and a builder for your own song.
 
 Availability: ${PLAY_LIVE ? 'Google Play: ' + PLAY_URL : 'Android app coming soon to Google Play (package app.tumbao.trainer)'}. Web version (free part): ${SITE}app/
 

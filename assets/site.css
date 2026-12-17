@@ -149,6 +149,14 @@ main.narrow{max-width:900px}
 .hub p{margin:0 0 6px} .hub .read{font-weight:600}
 .start{display:inline-block;vertical-align:middle;margin-left:6px;padding:2px 9px;background:var(--rojo);color:#fff;border-radius:999px;font:400 13px/1.5 var(--sans);letter-spacing:.02em}
 
+.see{margin:14px 0 4px;padding:8px 12px;background:var(--cal);border:2px dashed var(--tinta);border-radius:10px;font-size:17px}
+.tbl{overflow-x:auto;margin:10px 0 18px;border:2px solid var(--tinta);border-radius:12px;background:var(--cal)}
+.tbl table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.3}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid rgba(23,48,58,.25)}
+.tbl thead th{background:var(--tinta);color:var(--yeso);font-weight:600} .tbl tbody th{font-weight:700;color:var(--mar);white-space:nowrap}
+.tbl tr:last-child th,.tbl tr:last-child td{border-bottom:0}
+.navg{margin-left:auto;color:var(--yeso);font:600 16px/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:8px 6px;border-bottom:2px solid var(--ambar)}
+
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;padding:26px 22px 30px;gap:18px;text-align:left}
   .phone{width:min(260px,78%);transform:rotate(1.5deg)}
@@ -164,6 +172,7 @@ main.narrow{max-width:900px}
   .cta{gap:12px} .badge img{width:180px}
   .clave,.clave.wide{grid-template-columns:1fr;gap:6px}
   .chart{padding:10px 10px 12px}
+  .tbl table{font-size:14.5px} .tbl th,.tbl td{padding:6px 7px} .tbl tbody th{white-space:normal} .navg{font-size:14px}
   .answer{font-size:19px} .hub li{padding:12px 12px 10px 54px} .hub li::before{left:10px}
   .cells{gap:2px} .cells span{border-width:1.5px;border-radius:4px;font-size:12px} .cells span.and{font-size:10px}
 }
