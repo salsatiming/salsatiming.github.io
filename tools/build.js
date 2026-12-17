@@ -33,6 +33,10 @@ const SITE = 'https://salsatiming.github.io/';
 // property, which is verified with a DNS record instead.
 const GOOGLE_VERIFY = '01O83h9JarcD9pUh4DwDqVNGx_qNes5pgRuv30nkUMs';
 // Set to true on the day Tumbao is public on Google Play: the badge becomes a link to the store page.
+// Cloudflare Web Analytics (Matteo's choice, 17 Dec 2026): counts visits to the website pages, no cookies. The token is
+// public. Empty = no counter. It is NOT added to app/ (the web version) or to privacy.html, and never to the store app.
+const CF_TOKEN = '5a7bea1e0dc9434fbf7899dbb18aad60';
+const CF_BEACON = CF_TOKEN ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CF_TOKEN}"}'></script>\n` : '';
 const PLAY_LIVE = false;
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.tumbao.trainer';
 const EMAIL = 'myriadages.support@gmail.com';
@@ -274,7 +278,7 @@ function foot(l, u) {
   <p>${hubLink(l, u)} · <a href="${u}app/">${esc(t.web)}</a> · <a href="${u}privacy.html">${esc(t.privacy)}</a> · ${esc(t.contact)}: <a href="mailto:${EMAIL}">${EMAIL}</a></p>
   <p class="tm">${esc(t.tm)}</p>
 </footer>
-</body>
+${CF_BEACON}</body>
 </html>
 `;
 }
@@ -514,7 +518,7 @@ ${GUIDES.map(g => `    <li><a href="${SITE + guidePath(g, 'en')}">${esc(g.en.nav
   </ul>
 </section>
 </main>
-</body>
+${CF_BEACON}</body>
 </html>
 `);
 
