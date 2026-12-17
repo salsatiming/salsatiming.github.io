@@ -8,6 +8,7 @@ and keeps the privacy policy at its old address, which the store listings may st
 | --- | --- |
 | `index.html`, `es/`, `fr/` | Landing page in English, Spanish and French. Generated: edit `tools/build.js`, then run `node tools/build.js`. |
 | `salsa-rhythm/`, `find-the-1/`, `clave/` and their `es/` and `fr/` versions | Guide pages, written to be found on Google. Texts and pattern charts are in `tools/guides.js`; every count comes from the app's own patterns. Generated. |
+| `google39daf4f7fa796ad8.html` | Google Search Console ownership file. Never delete it. |
 | `404.html`, `robots.txt` | Generated. `robots.txt` only counts once the site is on its own domain. |
 | `app/index.html` | Web version: the free part of the app. Built in the app repo with `TUMBAO_WEB=1 node src/build.js`, copied from `out/web/index.html`. |
 | `privacy.html` | Privacy policy (linked from the stores). |

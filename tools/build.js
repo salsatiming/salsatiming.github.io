@@ -12,7 +12,7 @@ const { PAT, ROW, SRC, GUIDES, GT } = require('./guides.js');
 const SITE = 'https://salsatiming.github.io/';
 // Google Search Console, "HTML tag" verification: paste the content="..." value here. Not needed for a "Domain"
 // property, which is verified with a DNS record instead.
-const GOOGLE_VERIFY = '';
+const GOOGLE_VERIFY = '01O83h9JarcD9pUh4DwDqVNGx_qNes5pgRuv30nkUMs';
 // Set to true on the day Tumbao is public on Google Play: the badge becomes a link to the store page.
 const PLAY_LIVE = false;
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.tumbao.trainer';
