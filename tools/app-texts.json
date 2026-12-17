@@ -1,0 +1,611 @@
+{
+ "inst": {
+  "clave": {
+   "name": {
+    "en": "Clave",
+    "es": "Clave",
+    "fr": "Clave"
+   },
+   "desc": {
+    "en": "Two hardwood sticks struck together. They play a five-stroke pattern spread over two bars: one bar has three strokes, the other has two. A song still follows the clave when nobody is playing the sticks.",
+    "es": "Dos palos de madera dura que se golpean entre sí. Tocan un patrón de cinco golpes repartidos en dos compases: un compás tiene tres golpes y el otro dos. La canción sigue la clave aunque nadie esté tocando los palos.",
+    "fr": "Deux bâtons de bois dur frappés l'un contre l'autre. Ils jouent un motif de cinq coups étalé sur deux mesures : une mesure a trois coups, l'autre deux. Une chanson suit la clave même quand personne ne joue les bâtons."
+   }
+  },
+  "cowbell": {
+   "name": {
+    "en": "Cowbell",
+    "es": "Campana",
+    "fr": "Cloche"
+   },
+   "desc": {
+    "en": "The campana, or bongo bell: a large hand-held cowbell. When the song reaches the montuno, the bongo player puts the bongos down and picks it up. Its basic rhythm marks 1, 3, 5 and 7.",
+    "es": "La campana, o campana del bongosero: un cencerro grande que se sostiene en la mano. Cuando la canción llega al montuno, el bongosero deja los bongós y la toma. Su ritmo básico marca el 1, el 3, el 5 y el 7.",
+    "fr": "La campana, ou cloche du bongocero : une grosse cloche tenue à la main. Quand la chanson arrive au montuno, le joueur de bongos les pose et prend la cloche. Son rythme de base marque 1, 3, 5 et 7."
+   }
+  },
+  "congas": {
+   "name": {
+    "en": "Congas",
+    "es": "Congas",
+    "fr": "Congas"
+   },
+   "desc": {
+    "en": "Tall hand drums, called tumbadoras in Cuba. Their pattern is the tumbao, also called marcha: a crisp slap on 2 and 6, and two ringing open tones at the end of each bar, on 4 and 4-and, then on 8 and 8-and.",
+    "es": "Tambores altos que se tocan con las manos, llamados tumbadoras en Cuba. Su patrón es el tumbao, también llamado marcha: un slap seco en el 2 y el 6, y dos tonos abiertos que resuenan al final de cada compás, en el 4 y el 4-y, y luego en el 8 y el 8-y.",
+    "fr": "De grands tambours joués à la main, appelés tumbadoras à Cuba. Leur motif est le tumbao, aussi appelé marcha : un slap sec sur 2 et 6, et deux tons ouverts qui sonnent à la fin de chaque mesure, sur 4 et 4-et, puis sur 8 et 8-et."
+   }
+  },
+  "bongos": {
+   "name": {
+    "en": "Bongos",
+    "es": "Bongós",
+    "fr": "Bongos"
+   },
+   "desc": {
+    "en": "A pair of small hand drums, the larger hembra and the smaller macho. The player keeps the martillo (the hammer), a continuous eight-stroke pattern, and adds freer flourishes around it.",
+    "es": "Un par de tambores pequeños que se tocan con las manos: la hembra, más grande, y el macho, más pequeño. El bongosero mantiene el martillo, un patrón continuo de ocho golpes, y añade adornos más libres a su alrededor.",
+    "fr": "Une paire de petits tambours, le grand hembra et le petit macho. Le joueur tient le martillo (le marteau), un motif continu de huit coups, et ajoute des ornements plus libres autour."
+   }
+  },
+  "timbales": {
+   "name": {
+    "en": "Timbales",
+    "es": "Timbales",
+    "fr": "Timbales"
+   },
+   "desc": {
+    "en": "Two shallow drums played with sticks, with bells mounted above them. While the singer sings the verse, the player ticks the cáscara on the shells. In the montuno the sticks move to the bell.",
+    "es": "Dos tambores poco profundos que se tocan con baquetas, con campanas montadas encima. Mientras el cantante canta el verso, el timbalero toca la cáscara en los costados. En el montuno las baquetas pasan a la campana.",
+    "fr": "Deux tambours peu profonds joués avec des baguettes, avec des cloches montées au-dessus. Pendant que le chanteur chante le couplet, le joueur frappe la cáscara sur les fûts. Dans le montuno, les baguettes passent à la cloche."
+   }
+  },
+  "guiro": {
+   "name": {
+    "en": "Güiro",
+    "es": "Güiro",
+    "fr": "Güiro"
+   },
+   "desc": {
+    "en": "A notched gourd scraped with a stick, in long and short strokes. In the pattern used here: one long stroke on each strong count and two short ones after it. Often played by a singer.",
+    "es": "Una calabaza estriada que se raspa con un palito, con golpes largos y cortos. En el patrón que se usa aquí: un raspado largo en cada tiempo fuerte y dos cortos después. Suele tocarlo un cantante.",
+    "fr": "Une calebasse striée grattée avec une baguette, en coups longs et courts. Dans le motif utilisé ici : un coup long sur chaque temps fort et deux courts après. Souvent joué par un chanteur."
+   }
+  },
+  "maracas": {
+   "name": {
+    "en": "Maracas",
+    "es": "Maracas",
+    "fr": "Maracas"
+   },
+   "desc": {
+    "en": "A pair of shakers, often played by a singer. Like the güiro they sound a steady flow of even pulses, here one on every half count.",
+    "es": "Un par de sonajeros, que a menudo toca un cantante. Como el güiro, dan un flujo constante de pulsos iguales; aquí, uno en cada medio tiempo.",
+    "fr": "Une paire de hochets, souvent joués par un chanteur. Comme le güiro, ils font entendre un flot régulier de pulsations égales, ici une sur chaque demi-temps."
+   }
+  },
+  "piano": {
+   "name": {
+    "en": "Piano",
+    "es": "Piano",
+    "fr": "Piano"
+   },
+   "desc": {
+    "en": "The piano repeats a short syncopated pattern over the chords, called a guajeo or, by many salsa musicians, a montuno. Most are built on the 2-3 clave: on the beat first, then off the beat.",
+    "es": "El piano repite un patrón corto y sincopado sobre los acordes, llamado guajeo o, por muchos músicos de salsa, montuno. La mayoría se construyen sobre la clave 2-3: primero en el tiempo y después a contratiempo.",
+    "fr": "Le piano répète un court motif syncopé sur les accords, appelé guajeo ou, par beaucoup de musiciens de salsa, montuno. La plupart sont construits sur la clave 2-3 : d'abord sur le temps, puis à contretemps."
+   }
+  },
+  "bass": {
+   "name": {
+    "en": "Bass",
+    "es": "Bajo",
+    "fr": "Basse"
+   },
+   "desc": {
+    "en": "The bass plays its own tumbao. It avoids stressing the 1 and leans on 2-and and 4 instead. The note on 4 usually belongs to the next chord, so the harmony arrives a beat early.",
+    "es": "El bajo toca su propio tumbao. Evita acentuar el 1 y se apoya en el 2-y y en el 4. La nota del 4 suele pertenecer al acorde siguiente, así que la armonía llega un tiempo antes.",
+    "fr": "La basse joue son propre tumbao. Elle évite d'appuyer le 1 et s'appuie plutôt sur 2-et et 4. La note sur 4 appartient en général à l'accord suivant, donc l'harmonie arrive un temps en avance."
+   }
+  },
+  "horns": {
+   "name": {
+    "en": "Horns",
+    "es": "Metales",
+    "fr": "Cuivres"
+   },
+   "desc": {
+    "en": "Trumpets and trombones, sometimes a saxophone. In the mambo they take over with short repeated figures, known as moñas.",
+    "es": "Trompetas y trombones, a veces un saxofón. En el mambo toman el mando con figuras cortas y repetidas, llamadas moñas.",
+    "fr": "Trompettes et trombones, parfois un saxophone. Dans le mambo, ils prennent le dessus avec de courtes figures répétées, appelées moñas."
+   }
+  },
+  "count": {
+   "name": {
+    "en": "Count",
+    "es": "Conteo",
+    "fr": "Décompte"
+   },
+   "desc": {
+    "en": "A voice counting the eight counts of the dance. In the basic step you move on 1, 2, 3 and 5, 6, 7, and pause on 4 and 8. Use the voice to get started, then switch it off.",
+    "es": "Una voz que cuenta los ocho tiempos del baile. En el paso básico te mueves en 1, 2, 3 y 5, 6, 7, y haces pausa en el 4 y el 8. Usa la voz para empezar y luego quítala.",
+    "fr": "Une voix qui compte les huit temps de la danse. Dans le pas de base, on bouge sur 1, 2, 3 et 5, 6, 7, et on marque une pause sur 4 et 8. Utilisez la voix pour démarrer, puis coupez-la."
+   }
+  }
+ },
+ "sec": {
+  "Intro": {
+   "name": {
+    "en": "Intro",
+    "es": "Intro",
+    "fr": "Intro"
+   },
+   "what": {
+    "en": "The opening. Only part of the band plays, so the groove is easy to read before it gets busy.",
+    "es": "La apertura. Solo toca parte de la banda, así que el groove se entiende bien antes de que se llene.",
+    "fr": "L'ouverture. Une partie seulement de l'orchestre joue, donc le groove est facile à lire avant que ça se remplisse."
+   },
+   "listen": {
+    "en": "The clave, and where 1 is. Set your count now: it gets harder to find once everyone is in.",
+    "es": "La clave, y dónde está el 1. Fija tu conteo ahora: cuesta más encontrarlo cuando entran todos.",
+    "fr": "La clave, et où est le 1. Calez votre décompte maintenant : c'est plus dur de le trouver quand tout le monde est entré."
+   },
+   "dance": {
+    "en": "A good moment to wait, or to start a small basic.",
+    "es": "Buen momento para esperar, o para empezar un básico pequeño.",
+    "fr": "Un bon moment pour attendre, ou pour commencer un petit pas de base."
+   },
+   "next": {
+    "en": "A short roll on the timbales, and the rest of the band comes in on a 1.",
+    "es": "Un redoble corto de los timbales, y el resto de la banda entra en un 1.",
+    "fr": "Un court roulement de timbales, et le reste de l'orchestre entre sur un 1."
+   }
+  },
+  "Verse": {
+   "name": {
+    "en": "Verse",
+    "es": "Verso",
+    "fr": "Couplet"
+   },
+   "what": {
+    "en": "The sung part that opens a salsa song, before the montuno. The band holds back to leave room for the singer.",
+    "es": "La parte cantada que abre una canción de salsa, antes del montuno. La banda se contiene para dejar espacio al cantante.",
+    "fr": "La partie chantée qui ouvre une chanson de salsa, avant le montuno. L'orchestre se retient pour laisser de la place au chanteur."
+   },
+   "listen": {
+    "en": "The dry ticking of the cáscara on the shells of the timbales, and the patter of the martillo on the bongos. There is no cowbell.",
+    "es": "El tic seco de la cáscara en los costados de los timbales y el repiqueteo del martillo en los bongós. No hay campana.",
+    "fr": "Le tic-tac sec de la cáscara sur les fûts des timbales, et le crépitement du martillo sur les bongos. Il n'y a pas de cloche."
+   },
+   "dance": {
+    "en": "The energy is lower, so the basic and simple turns fit well.",
+    "es": "La energía es más baja, así que el básico y las vueltas sencillas encajan bien.",
+    "fr": "L'énergie est plus basse, donc le pas de base et les tours simples vont bien."
+   },
+   "next": {
+    "en": "A short roll on the timbales, then the cowbell arrives. That is the montuno.",
+    "es": "Un redoble corto de los timbales y llega la campana. Eso es el montuno.",
+    "fr": "Un court roulement de timbales, puis la cloche arrive. C'est le montuno."
+   }
+  },
+  "Montuno": {
+   "name": {
+    "en": "Montuno",
+    "es": "Montuno",
+    "fr": "Montuno"
+   },
+   "what": {
+    "en": "The call-and-response section: the lead singer improvises a line and the chorus answers with a fixed refrain. Once it starts, it usually runs to the end of the song.",
+    "es": "La sección de coro y pregón: el cantante solista improvisa una frase y el coro responde con un estribillo fijo. Cuando empieza, suele durar hasta el final de la canción.",
+    "fr": "La partie question-réponse : le chanteur principal improvise une phrase et le chœur répond par un refrain fixe. Une fois lancée, elle va en général jusqu'à la fin de la chanson."
+   },
+   "listen": {
+    "en": "The bongo player has picked up the cowbell, which marks 1, 3, 5 and 7. The timbales have moved from the shell to the bell, and the congas now use two drums.",
+    "es": "El bongosero ha tomado la campana, que marca el 1, el 3, el 5 y el 7. Los timbales han pasado del costado a la campana, y las congas usan ahora dos tambores.",
+    "fr": "Le bongocero a pris la cloche, qui marque 1, 3, 5 et 7. Les timbales sont passées du fût à la cloche, et les congas jouent maintenant sur deux tambours."
+   },
+   "dance": {
+    "en": "This is the louder part. The cowbell makes the strong counts easy to feel, so it suits bigger figures.",
+    "es": "Es la parte más fuerte. La campana hace fáciles de sentir los tiempos fuertes, así que va bien para figuras más grandes.",
+    "fr": "C'est la partie la plus forte. La cloche rend les temps forts faciles à sentir, donc elle convient aux figures plus grandes."
+   },
+   "next": {
+    "en": "The horns come in for a mambo, or the band drops out for a break.",
+    "es": "Entran los metales para un mambo, o la banda se calla para un corte.",
+    "fr": "Les cuivres entrent pour un mambo, ou l'orchestre s'arrête pour un break."
+   }
+  },
+  "Mambo": {
+   "name": {
+    "en": "Mambo",
+    "es": "Mambo",
+    "fr": "Mambo"
+   },
+   "what": {
+    "en": "A part of the montuno in which the horns repeat a short figure over the groove.",
+    "es": "Una parte del montuno en la que los metales repiten una figura corta sobre el groove.",
+    "fr": "Une partie du montuno où les cuivres répètent une courte figure par-dessus le groove."
+   },
+   "listen": {
+    "en": "The horn figure and how it sits against the clave. The rhythm section underneath has not changed.",
+    "es": "La figura de los metales y cómo encaja con la clave. La sección rítmica de debajo no ha cambiado.",
+    "fr": "La figure des cuivres et sa place par rapport à la clave. La section rythmique en dessous n'a pas changé."
+   },
+   "dance": {
+    "en": "Horn hits are natural moments for an accent or a bit of styling.",
+    "es": "Los golpes de los metales son momentos naturales para un acento o un poco de estilo.",
+    "fr": "Les coups de cuivres sont des moments naturels pour un accent ou un peu de style."
+   },
+   "next": {
+    "en": "The horns stop and the montuno carries on.",
+    "es": "Los metales paran y el montuno sigue.",
+    "fr": "Les cuivres s'arrêtent et le montuno continue."
+   }
+  },
+  "Presión": {
+   "name": {
+    "en": "Presión",
+    "es": "Presión",
+    "fr": "Presión"
+   },
+   "what": {
+    "en": "A breakdown that comes from timba: the bass and the congas drop out while the piano and the bells keep going.",
+    "es": "Una bajada que viene de la timba: el bajo y las congas se callan mientras el piano y las campanas siguen.",
+    "fr": "Un break qui vient de la timba : la basse et les congas s'arrêtent pendant que le piano et les cloches continuent."
+   },
+   "listen": {
+    "en": "The hole where the bass was. The cowbell and the piano are carrying the time on their own.",
+    "es": "El hueco donde estaba el bajo. La campana y el piano llevan el tiempo solos.",
+    "fr": "Le trou là où était la basse. La cloche et le piano portent le temps à eux seuls."
+   },
+   "dance": {
+    "en": "With no bass it is easy to drift. Keep the basic small and stay on the count until the bass comes back.",
+    "es": "Sin bajo es fácil desviarse. Mantén el básico pequeño y sigue el conteo hasta que vuelva el bajo.",
+    "fr": "Sans basse, on dérive facilement. Gardez un petit pas de base et restez sur le décompte jusqu'au retour de la basse."
+   },
+   "next": {
+    "en": "Bass and congas return together on a 1.",
+    "es": "El bajo y las congas vuelven juntos en un 1.",
+    "fr": "La basse et les congas reviennent ensemble sur un 1."
+   }
+  },
+  "Percussion": {
+   "name": {
+    "en": "Percussion",
+    "es": "Percusión",
+    "fr": "Percussions"
+   },
+   "what": {
+    "en": "Piano and bass stop and the percussion carries on alone. Bands use a stretch like this for a drum solo, or to wind the dancers up before the horns return. Its place in this song is the app's own choice.",
+    "es": "El piano y el bajo se callan y la percusión sigue sola. Las bandas usan un tramo así para un solo de percusión, o para calentar a los bailadores antes de que vuelvan los metales. Su lugar en esta canción es una elección de la app.",
+    "fr": "Le piano et la basse s'arrêtent et les percussions continuent seules. Les orchestres utilisent un passage comme celui-ci pour un solo de percussions, ou pour chauffer les danseurs avant le retour des cuivres. Sa place dans cette chanson est un choix de l'appli."
+   },
+   "listen": {
+    "en": "The two bells and the congas, with no chords around them. The clave is easier to hear now than at any other point of the song.",
+    "es": "Las dos campanas y las congas, sin acordes alrededor. Ahora la clave se oye mejor que en cualquier otro momento de la canción.",
+    "fr": "Les deux cloches et les congas, sans accords autour. La clave s'entend mieux maintenant qu'à tout autre moment de la chanson."
+   },
+   "dance": {
+    "en": "There is no harmony to lean on, only rhythm. A good place for footwork.",
+    "es": "No hay armonía en la que apoyarse, solo ritmo. Buen momento para trabajar los pies.",
+    "fr": "Pas d'harmonie sur laquelle s'appuyer, seulement du rythme. Un bon moment pour le jeu de jambes."
+   },
+   "next": {
+    "en": "A roll on the timbales, and the whole band comes back on a 1.",
+    "es": "Un redoble de los timbales y toda la banda vuelve en un 1.",
+    "fr": "Un roulement de timbales, et tout l'orchestre revient sur un 1."
+   }
+  },
+  "Piano and bass": {
+   "name": {
+    "en": "Piano and bass",
+    "es": "Piano y bajo",
+    "fr": "Piano et basse"
+   },
+   "what": {
+    "en": "The drums and bells drop out. The piano and the bass carry on with the clave and the güiro. Its place in this song is the app's own choice.",
+    "es": "Los tambores y las campanas se callan. El piano y el bajo siguen con la clave y el güiro. Su lugar en esta canción es una elección de la app.",
+    "fr": "Les tambours et les cloches s'arrêtent. Le piano et la basse continuent avec la clave et le güiro. Sa place dans cette chanson est un choix de l'appli."
+   },
+   "listen": {
+    "en": "The piano pattern, now in the open: two notes on the beat, then off the beat until the phrase starts again.",
+    "es": "El patrón del piano, ahora al descubierto: dos notas en el tiempo y luego a contratiempo hasta que la frase vuelve a empezar.",
+    "fr": "Le motif du piano, maintenant à découvert : deux notes sur le temps, puis à contretemps jusqu'à ce que la phrase recommence."
+   },
+   "dance": {
+    "en": "The band is quiet, so keep it small and close.",
+    "es": "La banda está tranquila, así que baila pequeño y cerca.",
+    "fr": "L'orchestre est calme, alors dansez petit et serré."
+   },
+   "next": {
+    "en": "A roll on the timbales, and the montuno comes back with both bells.",
+    "es": "Un redoble de los timbales y el montuno vuelve con las dos campanas.",
+    "fr": "Un roulement de timbales, et le montuno revient avec les deux cloches."
+   }
+  },
+  "Break": {
+   "name": {
+    "en": "Break",
+    "es": "Corte",
+    "fr": "Break"
+   },
+   "what": {
+    "en": "The whole band hits together and then stops.",
+    "es": "Toda la banda golpea a la vez y luego se calla.",
+    "fr": "Tout l'orchestre frappe ensemble, puis s'arrête."
+   },
+   "listen": {
+    "en": "The hit, and the silence after it. The count keeps running through the gap even though nobody plays.",
+    "es": "El golpe, y el silencio que le sigue. El conteo continúa por el hueco aunque nadie toque.",
+    "fr": "Le coup, et le silence après. Le décompte continue dans le trou même si personne ne joue."
+   },
+   "dance": {
+    "en": "Stop with the band, hold it, and start again on the next 1.",
+    "es": "Para con la banda, aguanta y vuelve a empezar en el siguiente 1.",
+    "fr": "Arrêtez-vous avec l'orchestre, tenez, et repartez sur le 1 suivant."
+   },
+   "next": {
+    "en": "Everyone is back on the next 1.",
+    "es": "Todos vuelven en el siguiente 1.",
+    "fr": "Tout le monde revient sur le 1 suivant."
+   }
+  },
+  "Ending": {
+   "name": {
+    "en": "Ending",
+    "es": "Final",
+    "fr": "Fin"
+   },
+   "what": {
+    "en": "The last figure of the song.",
+    "es": "La última figura de la canción.",
+    "fr": "La dernière figure de la chanson."
+   },
+   "listen": {
+    "en": "A short run of hits by the whole band. The last one is the final chord, and it rings.",
+    "es": "Una serie corta de golpes de toda la banda. El último es el acorde final, y se queda sonando.",
+    "fr": "Une courte série de coups de tout l'orchestre. Le dernier est l'accord final, et il résonne."
+   },
+   "dance": {
+    "en": "Finish on the last chord.",
+    "es": "Termina en el último acorde.",
+    "fr": "Finissez sur le dernier accord."
+   },
+   "next": {
+    "en": "That is the end of the song.",
+    "es": "Ese es el final de la canción.",
+    "fr": "C'est la fin de la chanson."
+   }
+  }
+ },
+ "gloss": {
+  "Clave": {
+   "name": {
+    "en": "Clave",
+    "es": "Clave",
+    "fr": "Clave"
+   },
+   "text": {
+    "en": "A five-stroke pattern spread over two bars, three strokes in one and two in the other, that the whole band plays around. Also the name of the two sticks it is played on.",
+    "es": "Un patrón de cinco golpes repartidos en dos compases, tres en uno y dos en el otro, alrededor del cual toca toda la banda. También es el nombre de los dos palos con los que se toca.",
+    "fr": "Un motif de cinq coups étalé sur deux mesures, trois coups dans l'une et deux dans l'autre, autour duquel joue tout l'orchestre. C'est aussi le nom des deux bâtons sur lesquels on le joue."
+   }
+  },
+  "2-3 and 3-2": {
+   "name": {
+    "en": "2-3 and 3-2",
+    "es": "2-3 y 3-2",
+    "fr": "2-3 et 3-2"
+   },
+   "text": {
+    "en": "The two directions of the clave: 2-3 puts the bar with two strokes first, 3-2 the bar with three. Most salsa is in 2-3.",
+    "es": "Los dos sentidos de la clave: 2-3 pone primero el compás con dos golpes, 3-2 el de tres. La mayor parte de la salsa está en 2-3.",
+    "fr": "Les deux sens de la clave : en 2-3, la mesure à deux coups vient d'abord, en 3-2 celle à trois. La plupart de la salsa est en 2-3."
+   }
+  },
+  "Son clave and rumba clave": {
+   "name": {
+    "en": "Son clave and rumba clave",
+    "es": "Clave de son y clave de rumba",
+    "fr": "Clave son et clave rumba"
+   },
+   "text": {
+    "en": "The two versions of the clave. They differ by one stroke: rumba clave plays the last stroke of the three-stroke bar half a count later. Salsa nearly always uses son clave.",
+    "es": "Las dos versiones de la clave. Se diferencian en un golpe: la clave de rumba toca medio tiempo más tarde el último golpe del compás de tres. La salsa usa casi siempre la clave de son.",
+    "fr": "Les deux versions de la clave. Elles diffèrent d'un coup : la clave rumba joue le dernier coup de la mesure à trois coups un demi-temps plus tard. La salsa utilise presque toujours la clave son."
+   }
+  },
+  "The eight counts": {
+   "name": {
+    "en": "The eight counts",
+    "es": "Los ocho tiempos",
+    "fr": "Les huit temps"
+   },
+   "text": {
+    "en": "Dancers count two bars of music as 1 to 8. In the basic step you move on 1, 2, 3 and 5, 6, 7, and pause on 4 and 8.",
+    "es": "Los bailarines cuentan dos compases de música del 1 al 8. En el paso básico te mueves en 1, 2, 3 y 5, 6, 7, y haces pausa en el 4 y el 8.",
+    "fr": "Les danseurs comptent deux mesures de musique de 1 à 8. Dans le pas de base, on bouge sur 1, 2, 3 et 5, 6, 7, et on marque une pause sur 4 et 8."
+   }
+  },
+  "On1 and On2": {
+   "name": {
+    "en": "On1 and On2",
+    "es": "On1 y On2",
+    "fr": "On1 et On2"
+   },
+   "text": {
+    "en": "Where the break step falls, the step on which you change direction. On1 breaks on 1 and 5. New York On2, taught by Eddie Torres, keeps the same steps but breaks on 2 and 6, with the conga slap. Other kinds of On2 step on 2, 3, 4 and 6, 7, 8; teachers disagree about their names, so the app leaves them out. Pick yours under Dance timing.",
+    "es": "Dónde cae el paso de quiebre, el paso en que cambias de dirección. On1 quiebra en 1 y 5. El On2 de Nueva York, que enseña Eddie Torres, mantiene los mismos pasos pero quiebra en 2 y 6, con el slap de la conga. Otras formas de On2 pisan en 2, 3, 4 y 6, 7, 8; los profesores no se ponen de acuerdo en sus nombres, así que la app las deja fuera. Elige el tuyo en Tiempo de baile.",
+    "fr": "L'endroit où tombe le pas de break, celui où vous changez de direction. On1 casse sur 1 et 5. L'On2 de New York, enseigné par Eddie Torres, garde les mêmes pas mais casse sur 2 et 6, avec le slap de la conga. D'autres formes d'On2 marchent sur 2, 3, 4 et 6, 7, 8 ; les professeurs ne s'accordent pas sur leurs noms, donc l'app les laisse de côté. Choisissez le vôtre sous Timing de danse."
+   }
+  },
+  "Tumbao": {
+   "name": {
+    "en": "Tumbao",
+    "es": "Tumbao",
+    "fr": "Tumbao"
+   },
+   "text": {
+    "en": "The repeating pattern of the congas, also called marcha, and the repeating pattern of the bass.",
+    "es": "El patrón repetido de las congas, también llamado marcha, y el patrón repetido del bajo.",
+    "fr": "Le motif répété des congas, aussi appelé marcha, et le motif répété de la basse."
+   }
+  },
+  "Montuno": {
+   "name": {
+    "en": "Montuno",
+    "es": "Montuno",
+    "fr": "Montuno"
+   },
+   "text": {
+    "en": "Two things: the call-and-response section that follows the verse, and the repeating piano pattern at the centre of it.",
+    "es": "Dos cosas: la sección de coro y pregón que sigue al verso, y el patrón repetido del piano que está en su centro.",
+    "fr": "Deux choses : la partie question-réponse qui suit le couplet, et le motif de piano répété qui en est le cœur."
+   }
+  },
+  "Guajeo": {
+   "name": {
+    "en": "Guajeo",
+    "es": "Guajeo",
+    "fr": "Guajeo"
+   },
+   "text": {
+    "en": "The proper name for the repeating piano pattern that many salsa musicians call a montuno.",
+    "es": "El nombre propio del patrón repetido del piano que muchos músicos de salsa llaman montuno.",
+    "fr": "Le vrai nom du motif de piano répété que beaucoup de musiciens de salsa appellent montuno."
+   }
+  },
+  "Coro and pregón": {
+   "name": {
+    "en": "Coro and pregón",
+    "es": "Coro y pregón",
+    "fr": "Coro et pregón"
+   },
+   "text": {
+    "en": "The call and response of the montuno section. The lead singer improvises a line, the pregón, and the chorus answers with a fixed refrain, the coro.",
+    "es": "La llamada y respuesta de la sección del montuno. El cantante solista improvisa una frase, el pregón, y el coro responde con un estribillo fijo.",
+    "fr": "La question-réponse de la partie montuno. Le chanteur principal improvise une phrase, le pregón, et le chœur répond par un refrain fixe, le coro."
+   }
+  },
+  "Cáscara": {
+   "name": {
+    "en": "Cáscara",
+    "es": "Cáscara",
+    "fr": "Cáscara"
+   },
+   "text": {
+    "en": "The pattern the timbales player ticks on the shell of the drum while the singer sings the verse. The word means shell.",
+    "es": "El patrón que el timbalero toca en el costado del tambor mientras el cantante canta el verso.",
+    "fr": "Le motif que le joueur de timbales frappe sur le fût du tambour pendant que le chanteur chante le couplet. Le mot veut dire coquille."
+   }
+  },
+  "Abanico": {
+   "name": {
+    "en": "Abanico",
+    "es": "Abanico",
+    "fr": "Abanico"
+   },
+   "text": {
+    "en": "A fill on the timbales: a rimshot and a short roll that lands on the next 1. It tells the band and the dancers that a new section is coming. Where the songs here place it is the app's own choice.",
+    "es": "Un adorno de los timbales: un golpe de aro y un redoble corto que cae en el siguiente 1. Avisa a la banda y a los bailarines de que llega una sección nueva. Dónde lo colocan las canciones de esta app es decisión de la propia app.",
+    "fr": "Un break de timbales : un rimshot et un court roulement qui retombe sur le 1 suivant. Il annonce à l'orchestre et aux danseurs qu'une nouvelle partie arrive. Là où les chansons d'ici le placent est un choix de l'appli."
+   }
+  },
+  "Martillo": {
+   "name": {
+    "en": "Martillo",
+    "es": "Martillo",
+    "fr": "Martillo"
+   },
+   "text": {
+    "en": "The continuous eight-stroke pattern of the bongos. The word means hammer.",
+    "es": "El patrón continuo de ocho golpes de los bongós.",
+    "fr": "Le motif continu de huit coups des bongos. Le mot veut dire marteau."
+   }
+  },
+  "Campana": {
+   "name": {
+    "en": "Campana",
+    "es": "Campana",
+    "fr": "Campana"
+   },
+   "text": {
+    "en": "The large hand-held cowbell, also called the bongo bell, which the bongo player picks up in the montuno.",
+    "es": "El cencerro grande de mano, también llamado campana del bongosero, que el bongosero toma en el montuno.",
+    "fr": "La grosse cloche tenue à la main, aussi appelée cloche du bongocero, que le joueur de bongos prend dans le montuno."
+   }
+  },
+  "Mambo and moña": {
+   "name": {
+    "en": "Mambo and moña",
+    "es": "Mambo y moña",
+    "fr": "Mambo et moña"
+   },
+   "text": {
+    "en": "Parts of the montuno section in which the horns take over. A moña is one of their short repeated figures.",
+    "es": "Partes de la sección del montuno en las que los metales toman el mando. Una moña es una de sus figuras cortas y repetidas.",
+    "fr": "Les passages du montuno où les cuivres prennent le dessus. Une moña est l'une de leurs courtes figures répétées."
+   }
+  },
+  "Presión": {
+   "name": {
+    "en": "Presión",
+    "es": "Presión",
+    "fr": "Presión"
+   },
+   "text": {
+    "en": "A breakdown in timba: the bass and the congas drop out and the rest of the band keeps the groove going.",
+    "es": "Una bajada de la timba: el bajo y las congas se callan y el resto de la banda mantiene el ritmo.",
+    "fr": "Un break de timba : la basse et les congas s'arrêtent et le reste de l'orchestre garde le groove."
+   }
+  },
+  "Timba": {
+   "name": {
+    "en": "Timba",
+    "es": "Timba",
+    "fr": "Timba"
+   },
+   "text": {
+    "en": "A Cuban genre based on son, with salsa, funk and Afro-Cuban folkloric music in it. The name came into use in the late 1980s.",
+    "es": "Un género cubano basado en el son, con salsa, funk y música folclórica afrocubana. El nombre empezó a usarse a finales de los años ochenta.",
+    "fr": "Un genre cubain basé sur le son, avec de la salsa, du funk et de la musique folklorique afro-cubaine. Le nom est apparu à la fin des années 1980."
+   }
+  },
+  "Casino": {
+   "name": {
+    "en": "Casino",
+    "es": "Casino",
+    "fr": "Casino"
+   },
+   "text": {
+    "en": "The Cuban dance known abroad as Cuban salsa. It developed in Havana in the 1950s.",
+    "es": "El baile cubano que fuera de Cuba se conoce como salsa cubana. Se desarrolló en La Habana en los años cincuenta.",
+    "fr": "La danse cubaine connue à l'étranger sous le nom de salsa cubaine. Elle s'est développée à La Havane dans les années 1950."
+   }
+  },
+  "Rueda de casino": {
+   "name": {
+    "en": "Rueda de casino",
+    "es": "Rueda de casino",
+    "fr": "Rueda de casino"
+   },
+   "text": {
+    "en": "Casino danced by couples in a circle, with one person calling the figures and frequent changes of partner.",
+    "es": "Casino bailado por parejas en círculo, con una persona que canta las figuras y cambios frecuentes de pareja.",
+    "fr": "Le casino dansé par des couples en cercle, avec une personne qui annonce les figures et des changements de partenaire fréquents."
+   }
+  }
+ },
+ "timing": {
+  "on1": {
+   "en": "On1. You step on 1, 2, 3 and 5, 6, 7 and pause on 4 and 8. The break, where you change direction, is on 1 and 5: leaders break forward on 1, followers back. The amber marks in the fan show it.",
+   "es": "On1. Pisas en 1, 2, 3 y 5, 6, 7 y haces pausa en 4 y 8. El quiebre, donde cambias de dirección, está en 1 y 5: quien guía quiebra hacia delante en 1, quien sigue hacia atrás. Las marcas ámbar del abanico lo muestran.",
+   "fr": "On1. Vous marchez sur 1, 2, 3 et 5, 6, 7 et marquez une pause sur 4 et 8. Le break, où vous changez de direction, est sur 1 et 5 : le guide casse en avant sur 1, la personne guidée en arrière. Les repères ambre de l'éventail le montrent."
+  },
+  "on2": {
+   "en": "On2, New York style. The same steps and pauses, but the break is on 2 and 6: leaders break back on 2 and forward on 6, followers the opposite. It lines up with the conga slap on 2 and 6. The amber marks in the fan show it.",
+   "es": "On2, estilo Nueva York. Los mismos pasos y pausas, pero el quiebre está en 2 y 6: quien guía quiebra hacia atrás en 2 y hacia delante en 6, quien sigue al revés. Coincide con el slap de la conga en 2 y 6. Las marcas ámbar del abanico lo muestran.",
+   "fr": "On2, style New York. Les mêmes pas et les mêmes pauses, mais le break est sur 2 et 6 : le guide casse en arrière sur 2 et en avant sur 6, la personne guidée à l'inverse. Il tombe avec le slap de la conga sur 2 et 6. Les repères ambre de l'éventail le montrent."
+  }
+ }
+}
