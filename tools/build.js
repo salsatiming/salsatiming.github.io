@@ -547,9 +547,9 @@ ${groups.map(p => LANGS.map(l => `  <url>\n    <loc>${SITE + p[l]}</loc>\n    <l
 `);
 // robots.txt only counts at the top of a domain, so it starts working once the site is on its own domain.
 // Everything is open to search engines and to AI assistants' crawlers (Matteo, 17 Dec 2026: he wants them to be able
-// to read and recommend the site). They are named so that nobody has to guess; `*` already covers them.
-const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Bingbot', 'Googlebot', 'Applebot', 'DuckAssistBot', 'meta-externalagent', 'MistralAI-User'];
-write('robots.txt', `User-agent: *\nAllow: /\n\n${AI_BOTS.map(b => 'User-agent: ' + b).join('\n')}\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+// to read and recommend the site). Kept to the simplest possible file: a list naming each bot under one Allow was tried
+// the same day, and Gemini then refused the site with GOOGLE_EXTENDED_OPT_OUT (cause unproven), so no bot is named.
+write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 
 // llms.txt: a plain summary for AI assistants and search tools that read it (llmstxt.org).
 const e = T.en;
