@@ -25,6 +25,54 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/"/>
   </url>
   <url>
+    <loc>https://salsatiming.github.io/guides/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/guides/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/es/guias/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/guides/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/fr/guides/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/guides/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/how-salsa-is-counted/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/how-salsa-is-counted/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/como-se-cuenta-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/compter-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/how-salsa-is-counted/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/es/como-se-cuenta-la-salsa/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/how-salsa-is-counted/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/como-se-cuenta-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/compter-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/how-salsa-is-counted/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/fr/compter-la-salsa/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/how-salsa-is-counted/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/como-se-cuenta-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/compter-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/how-salsa-is-counted/"/>
+  </url>
+  <url>
     <loc>https://salsatiming.github.io/salsa-rhythm/</loc>
     <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-rhythm/"/>
@@ -47,6 +95,30 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/ritmo-de-salsa/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/rythme-salsa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-rhythm/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/clave/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/clave/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/clave/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/clave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/clave/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/es/clave/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/clave/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/clave/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/clave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/clave/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/fr/clave/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/clave/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/clave/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/clave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/clave/"/>
   </url>
   <url>
     <loc>https://salsatiming.github.io/find-the-1/</loc>
@@ -73,28 +145,100 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/find-the-1/"/>
   </url>
   <url>
-    <loc>https://salsatiming.github.io/clave/</loc>
+    <loc>https://salsatiming.github.io/salsa-instruments/</loc>
     <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/clave/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/clave/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/clave/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/clave/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-instruments/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/instrumentos-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/instruments-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-instruments/"/>
   </url>
   <url>
-    <loc>https://salsatiming.github.io/es/clave/</loc>
+    <loc>https://salsatiming.github.io/es/instrumentos-de-la-salsa/</loc>
     <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/clave/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/clave/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/clave/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/clave/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-instruments/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/instrumentos-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/instruments-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-instruments/"/>
   </url>
   <url>
-    <loc>https://salsatiming.github.io/fr/clave/</loc>
+    <loc>https://salsatiming.github.io/fr/instruments-de-la-salsa/</loc>
     <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/clave/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/clave/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/clave/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/clave/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-instruments/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/instrumentos-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/instruments-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-instruments/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/salsa-song-structure/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-song-structure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/partes-de-una-cancion-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/structure-d-une-chanson-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-song-structure/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/es/partes-de-una-cancion-de-salsa/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-song-structure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/partes-de-una-cancion-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/structure-d-une-chanson-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-song-structure/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/fr/structure-d-une-chanson-de-salsa/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-song-structure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/partes-de-una-cancion-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/structure-d-une-chanson-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-song-structure/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/on1-vs-on2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/on1-vs-on2/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/on1-y-on2/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/on1-et-on2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/on1-vs-on2/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/es/on1-y-on2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/on1-vs-on2/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/on1-y-on2/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/on1-et-on2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/on1-vs-on2/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/fr/on1-et-on2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/on1-vs-on2/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/on1-y-on2/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/on1-et-on2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/on1-vs-on2/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/salsa-glossary/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-glossary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/glosario-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/glossaire-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-glossary/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/es/glosario-de-salsa/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-glossary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/glosario-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/glossaire-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-glossary/"/>
+  </url>
+  <url>
+    <loc>https://salsatiming.github.io/fr/glossaire-de-la-salsa/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://salsatiming.github.io/salsa-glossary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://salsatiming.github.io/es/glosario-de-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://salsatiming.github.io/fr/glossaire-de-la-salsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salsatiming.github.io/salsa-glossary/"/>
   </url>
   <url>
     <loc>https://salsatiming.github.io/app/</loc>

@@ -3,7 +3,14 @@
 // Usage: node tools/build.js      Edit the texts below and in tools/guides.js, never the generated pages.
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
-const { PAT, ROW, SRC, GUIDES, GT } = require('./guides.js');
+const G1 = require('./guides.js'), G2 = require('./guides2.js');
+const { PAT, ROW } = G1, { EXTRA, ORDER, HEAR } = G2;
+// The app's own texts (instrument descriptions, song sections, glossary): node-free copy made by tools/pull-app-texts.py.
+const APP = require('./app-texts.json');
+const SRC = { ...G1.SRC, ...G2.SRC2 };
+const GT = Object.fromEntries(['en', 'es', 'fr'].map(l => [l, { ...G1.GT[l], ...G2.GT2[l] }]));
+const GUIDES = ORDER.map(id => G1.GUIDES.concat(G2.MORE).find(g => g.id === id));
+for (const g of GUIDES) for (const k of g.src) if (!SRC[k]) throw new Error('unknown source ' + k + ' in guide ' + g.id);
 
 // ---- settings ------------------------------------------------------------------------------------------------
 // The public address of the site. Change it here if the site moves to its own domain.
@@ -193,6 +200,20 @@ const gridRow = (lbl, pat, wide) => {
   return `<div class="clave${wide ? ' wide' : ''}"><b>${esc(lbl)}</b><div class="cells" role="img" aria-label="${esc(lbl)}: ${said}">${cells}</div></div>`;
 };
 const guidePath = (g, l) => dir(l) + g[l].slug + '/';
+const hubPath = l => dir(l) + GT[l].hubSlug + '/';
+// "Hear it": a link that opens the web version with only the chart's instruments and the count switched on.
+function hearLink(keys, l, u) {
+  const band = [], pat = []; let clave = '';
+  for (const k of keys) { const h = HEAR[k]; if (!h || band.includes(h[0])) continue; band.push(h[0]); pat.push(h[0] + '.' + h[1]); if (h[2]) clave = h[2]; }
+  if (!band.length) return '';
+  if (!band.includes('count')) band.push('count');
+  return `<a class="hear" rel="nofollow" href="${u}app/?band=${band.join(',')}&amp;pat=${pat.join(',')}${clave ? '&amp;clave=' + clave : ''}&amp;lang=${l}">${ico('play')}<span>${esc(GT[l].hear)}</span></a>`;
+}
+const chart = (keys, l, u) => `<div class="chart">${keys.map(k => gridRow(ROW[l][k], PAT[k], true)).join('')}${hearLink(keys, l, u)}</div>`;
+// Glossary entries whose last sentence only makes sense inside the app.
+const GLOSS_TRIM = ['On1 and On2', 'Abanico'];
+const lastOff = s => s.replace(/([.!?])\s+[^.!?]+[.!?]$/, '$1');
+const anchor = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const LOCALE = { en: 'en_GB', es: 'es_ES', fr: 'fr_FR' };
 const ORG = { '@type': 'Organization', '@id': SITE + '#org', name: 'Tumbao', url: SITE, logo: SITE + 'assets/icon-512.png', email: EMAIL };
 
@@ -233,10 +254,11 @@ ${LANGS.map(k => `<link rel="alternate" hreflang="${k}" href="${SITE + alts[k]}"
 `;
 }
 const guideLinks = (l, u, skip) => GUIDES.filter(g => g.id !== skip).map(g => `<a href="${u}${guidePath(g, l)}">${esc(g[l].nav)}</a>`);
+const hubLink = (l, u) => `<a href="${u}${hubPath(l)}">${esc(GT[l].all)}</a>`;
 function foot(l, u) {
   const t = T[l];
   return `<footer>
-  <p>${guideLinks(l, u).join(' · ')}</p>
+  <p><b>${hubLink(l, u)}:</b> ${guideLinks(l, u).join(' · ')}</p>
   <p><a href="${u}app/">${esc(t.web)}</a> · <a href="${u}privacy.html">${esc(t.privacy)}</a> · ${esc(t.contact)}: <a href="mailto:${EMAIL}">${EMAIL}</a></p>
   <p class="tm">${esc(t.tm)}</p>
 </footer>
@@ -308,8 +330,10 @@ ${t.feats.map((f, i) => `    <article class="feat">
 ${t.learn.map(([h, p]) => `    <div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('\n')}
   </div>
   ${gridRow(t.claveLbl[0], PAT.clave23)}
+  ${hearLink(['clave23'], l, u)}
   ${gridRow(t.claveLbl[1], PAT.clave32)}
-  <p class="readmore"><b>${esc(t.readMore)}:</b> ${guideLinks(l, u).join(' · ')}</p>
+  ${hearLink(['clave32'], l, u)}
+  <p class="readmore"><b>${esc(t.readMore)}:</b> ${guideLinks(l, u).concat(hubLink(l, u)).join(' · ')}</p>
 </section>
 
 <section class="card">
@@ -347,13 +371,21 @@ ${t.faq.map(([q, a]) => `  <details><summary>${esc(q)}</summary><p>${mail(a)}</p
 // ---- guide pages ---------------------------------------------------------------------------------------------
 function guidePage(g, l) {
   const t = g[l], gt = GT[l], pathName = guidePath(g, l), u = l === 'en' ? '../' : '../../', url = SITE + pathName;
+  const x = EXTRA[g.id][l], i = GUIDES.indexOf(g), prev = GUIDES[i - 1], next = GUIDES[i + 1];
+  const instBlock = id => `<h3>${esc(APP.inst[id].name[l])}</h3>\n<p>${esc(APP.inst[id].desc[l])}</p>`;
+  const secBlock = k => { const s = APP.sec[k]; return `<h3>${esc(s.name[l])}</h3>\n<p>${esc(s.what[l])}</p>\n<p><b>${esc(gt.listen)}:</b> ${esc(s.listen[l])}</p>\n<p><b>${esc(gt.over)}:</b> ${esc(s.next[l])}</p>`; };
+  const glossBlock = () => `<dl class="gloss">${Object.entries(APP.gloss).map(([k, e]) => `<dt id="${anchor(k)}">${esc(e.name[l])}</dt><dd>${esc(GLOSS_TRIM.includes(k) ? lastOff(e.text[l]) : e.text[l])}</dd>`).join('\n')}</dl>`;
   const alts = Object.fromEntries(LANGS.map(k => [k, guidePath(g, k)]));
   const body = t.blocks.map(b =>
     b.h ? `<h2>${esc(b.h)}</h2>`
     : b.p ? `<p>${esc(b.p)}</p>`
     : b.ul ? `<ul>${b.ul.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`
     : b.ol ? `<ol>${b.ol.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`
-    : `<div class="chart">${b.grid.map(k => gridRow(ROW[l][k], PAT[k], true)).join('')}</div>`).join('\n');
+    : b.inst ? instBlock(b.inst)
+    : b.sec ? secBlock(b.sec)
+    : b.gloss ? glossBlock()
+    : chart(b.grid, l, u)).join('\n');
+  const faq = x.faq.length ? `\n  <h2>${esc(gt.faqH)}</h2>\n${x.faq.map(([q, a]) => `  <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}` : '';
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -364,23 +396,28 @@ function guidePage(g, l) {
       ORG,
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Tumbao', item: SITE + dir(l) },
-        { '@type': 'ListItem', position: 2, name: t.nav, item: url } ] },
+        { '@type': 'ListItem', position: 2, name: gt.guides, item: SITE + hubPath(l) },
+        { '@type': 'ListItem', position: 3, name: t.nav, item: url } ] },
+      ...(x.faq.length ? [{ '@type': 'FAQPage', '@id': url + '#faq', inLanguage: l,
+        mainEntity: x.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
     ],
   };
   return head({ l, u, pathName, title: t.title + ' | Tumbao', desc: t.desc, alts, ld, type: 'article' }) + `
 <main class="narrow">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="${u}${dir(l) || './'}">Tumbao</a> <span aria-hidden="true">›</span> ${esc(t.nav)}</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="${u}${dir(l) || './'}">Tumbao</a> <span aria-hidden="true">›</span> <a href="${u}${hubPath(l)}">${esc(gt.guides)}</a> <span aria-hidden="true">›</span> ${esc(t.nav)}</nav>
 <article class="card guide">
   <h1>${esc(t.h1)}</h1>
+  <p class="answer">${esc(x.answer)}</p>
   <p class="lede2">${esc(t.lede)}</p>
-${body}
+${body}${faq}
+  <nav class="prevnext">${prev ? `<a rel="prev" href="${u}${guidePath(prev, l)}"><span aria-hidden="true">←</span> ${esc(prev[l].nav)}</a>` : '<span></span>'}${next ? `<a rel="next" href="${u}${guidePath(next, l)}">${esc(next[l].nav)} <span aria-hidden="true">→</span></a>` : ''}</nav>
   <div class="cta"><a class="plaque" href="${u}app/">${ico('play')}<span>${esc(gt.cta)}</span></a>${getBadge(l, u)}</div>
   <p class="small">${esc(gt.legend)}</p>
 </article>
 
 <section class="card more">
   <h2>${esc(gt.more)}</h2>
-  <p>${guideLinks(l, u, g.id).concat(`<a href="${u}${dir(l) || './'}">Tumbao: ${esc(T[l].tag)}</a>`).join(' · ')}</p>
+  <p>${guideLinks(l, u, g.id).concat(hubLink(l, u), `<a href="${u}${dir(l) || './'}">Tumbao: ${esc(T[l].tag)}</a>`).join(' · ')}</p>
   <h3>${esc(gt.srcH)}</h3>
   <p class="small">${esc(gt.srcNote)}</p>
   <ul class="srcs">${g.src.map(k => `<li><a href="${SRC[k][1]}" rel="noopener">${esc(SRC[k][0])}</a></li>`).join('')}</ul>
@@ -390,10 +427,51 @@ ${body}
 ` + foot(l, u);
 }
 
+// ---- the guides page -----------------------------------------------------------------------------------------
+function hubPage(l) {
+  const gt = GT[l], pathName = hubPath(l), u = l === 'en' ? '../' : '../../', url = SITE + pathName;
+  const alts = Object.fromEntries(LANGS.map(k => [k, hubPath(k)]));
+  const ld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'CollectionPage', '@id': url + '#page', name: gt.hubTitle, description: gt.hubDesc, inLanguage: l, url, isPartOf: { '@id': SITE + '#site' }, publisher: { '@id': SITE + '#org' },
+        mainEntity: { '@type': 'ItemList', itemListElement: GUIDES.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g[l].nav, url: SITE + guidePath(g, l) })) } },
+      ORG,
+      { '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Tumbao', item: SITE + dir(l) },
+        { '@type': 'ListItem', position: 2, name: gt.guides, item: url } ] },
+    ],
+  };
+  return head({ l, u, pathName, title: gt.hubTitle + ' | Tumbao', desc: gt.hubDesc, alts, ld, type: 'website' }) + `
+<main class="narrow">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="${u}${dir(l) || './'}">Tumbao</a> <span aria-hidden="true">›</span> ${esc(gt.guides)}</nav>
+<article class="card guide">
+  <h1>${esc(gt.hubH1)}</h1>
+  <p class="lede2">${esc(gt.hubLede)}</p>
+  <ol class="hub">
+${GUIDES.map((g, i) => `    <li><h2><a href="${u}${guidePath(g, l)}">${esc(g[l].nav)}</a>${i ? '' : ` <span class="start">${esc(gt.start)}</span>`}</h2><p>${esc(EXTRA[g.id][l].answer)}</p><p><a class="read" href="${u}${guidePath(g, l)}">${esc(gt.read)} <span aria-hidden="true">→</span></a></p></li>`).join('\n')}
+  </ol>
+  <div class="cta"><a class="plaque" href="${u}app/">${ico('play')}<span>${esc(gt.cta)}</span></a>${getBadge(l, u)}</div>
+</article>
+</main>
+
+` + foot(l, u);
+}
+
 // ---- write everything ----------------------------------------------------------------------------------------
 const write = (rel, text) => { const out = path.join(root, rel); fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, text); };
 for (const l of LANGS) write(dir(l) + 'index.html', page(l));
 for (const g of GUIDES) for (const l of LANGS) write(guidePath(g, l) + 'index.html', guidePage(g, l));
+for (const l of LANGS) write(hubPath(l) + 'index.html', hubPage(l));
+
+// The web version (app/index.html) is a copy of the app's own build; it only gets an address and a description here.
+{
+  const f = path.join(root, 'app/index.html'); let h = fs.readFileSync(f, 'utf8');
+  if (!/<link rel="canonical"/.test(h)) h = h.replace('<meta charset="utf-8">', `<meta charset="utf-8">\n<link rel="canonical" href="${SITE}app/">`);
+  else h = h.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${SITE}app/">`);
+  if (!/<meta name="description"/.test(h)) h = h.replace('<meta charset="utf-8">', `<meta charset="utf-8">\n<meta name="description" content="${esc('Tumbao in your browser: a salsa band you can take apart, with a voice counting 1 to 8. The free part of the app, nothing to install.')}">`);
+  fs.writeFileSync(f, h);
+}
 
 // 404 page: GitHub Pages shows it for any address that does not exist. Absolute links, because it can appear anywhere.
 write('404.html', `<!doctype html>
@@ -414,6 +492,7 @@ write('404.html', `<!doctype html>
   <p>${esc(GT.en.notFoundP)}</p>
   <ul>
     <li><a href="${SITE}">Tumbao: ${esc(T.en.tag)}</a> · <a href="${SITE}es/">Español</a> · <a href="${SITE}fr/">Français</a></li>
+    <li><a href="${SITE + hubPath('en')}">${esc(GT.en.hubH1)}</a></li>
 ${GUIDES.map(g => `    <li><a href="${SITE + guidePath(g, 'en')}">${esc(g.en.nav)}</a></li>`).join('\n')}
     <li><a href="${SITE}app/">${esc(T.en.web)}</a></li>
     <li><a href="${SITE}privacy.html">${esc(T.en.privacy)}</a></li>
@@ -434,7 +513,7 @@ ${GUIDES.map(g => `    <li><a href="${SITE + guidePath(g, 'en')}">${esc(g.en.nav
 
 const altLinks = paths => LANGS.map(k => `    <xhtml:link rel="alternate" hreflang="${k}" href="${SITE + paths[k]}"/>`).join('\n')
   + `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE + paths.en}"/>`;
-const groups = [Object.fromEntries(LANGS.map(k => [k, dir(k)])), ...GUIDES.map(g => Object.fromEntries(LANGS.map(k => [k, guidePath(g, k)])))];
+const groups = [Object.fromEntries(LANGS.map(k => [k, dir(k)])), Object.fromEntries(LANGS.map(k => [k, hubPath(k)])), ...GUIDES.map(g => Object.fromEntries(LANGS.map(k => [k, guidePath(g, k)])))];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${groups.map(p => LANGS.map(l => `  <url>\n    <loc>${SITE + p[l]}</loc>\n    <lastmod>${UPDATED}</lastmod>\n${altLinks(p)}\n  </url>`).join('\n')).join('\n')}
@@ -472,6 +551,8 @@ Availability: ${PLAY_LIVE ? 'Google Play: ' + PLAY_URL : 'Android app coming soo
 
 ## Guides
 
+Every chart in the guides has a "Hear it" link that plays that pattern in the web version. All guides: ${SITE + hubPath('en')}
+
 ${GUIDES.map(g => `- [${g.en.nav}](${SITE + guidePath(g, 'en')}): ${g.en.desc} Also in [Spanish](${SITE + guidePath(g, 'es')}) and [French](${SITE + guidePath(g, 'fr')}).`).join('\n')}
 
 ## Salsa rhythm in short
@@ -487,4 +568,4 @@ ${e.faq.map(([q, a]) => '- ' + q + ' ' + a).join('\n')}
 
 Contact: ${EMAIL}
 `);
-console.log(`built ${3 + GUIDES.length * 3} pages, 404.html, sitemap.xml, robots.txt, llms.txt for ${SITE}` + (PLAY_LIVE ? '' : ' (Google Play badge not linked yet: PLAY_LIVE = false)'));
+console.log(`built ${6 + GUIDES.length * 3} pages, 404.html, sitemap.xml, robots.txt, llms.txt for ${SITE}` + (PLAY_LIVE ? '' : ' (Google Play badge not linked yet: PLAY_LIVE = false)'));

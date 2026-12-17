@@ -132,6 +132,23 @@ main.narrow{max-width:900px}
 .more .small{margin:0 0 8px}
 .srcs{margin:0;padding-left:1.2em;font-size:16px} .srcs li{margin:0 0 4px}
 
+/* guides: the one-line answer, "Hear it", glossary, the guides page */
+.answer{font:400 21px/1.35 var(--slab);color:var(--tinta);margin:0 0 14px;padding:12px 14px;background:var(--cal);border-left:6px solid var(--ambar);border-radius:6px}
+.hear{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0;padding:6px 14px 6px 11px;background:var(--ambar);color:var(--tinta);border:2px solid var(--tinta);border-radius:999px;box-shadow:3px 3px 0 var(--tinta);font:400 16px/1.2 var(--slab);text-decoration:none}
+.hear:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--tinta)}
+.hear .ico{width:15px;height:15px;fill:currentColor;stroke:currentColor}
+.learn .hear{margin:8px 0 6px}
+.guide h3{font-size:21px;color:var(--rojo);margin:22px 0 6px}
+.guide details{margin:0 0 10px}
+.gloss{margin:0} .gloss dt{font:400 21px/1.25 var(--slab);color:var(--rojo);margin:20px 0 4px;scroll-margin-top:12px} .gloss dd{margin:0}
+.prevnext{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:26px 0 0;padding-top:14px;border-top:2px dashed var(--tinta);font-size:17px}
+.guide .hub{list-style:none;margin:18px 0 0;padding:0;counter-reset:g}
+.hub li{counter-increment:g;position:relative;margin:0 0 14px;padding:14px 16px 12px 62px;background:var(--cal);border:2px solid var(--tinta);border-radius:14px;box-shadow:5px 5px 0 var(--tinta)}
+.hub li::before{content:counter(g);position:absolute;left:14px;top:14px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--ambar);border:2px solid var(--tinta);font:400 18px/1 var(--slab)}
+.hub h2{margin:0 0 6px;font-size:23px} .hub h2 a{color:inherit}
+.hub p{margin:0 0 6px} .hub .read{font-weight:600}
+.start{display:inline-block;vertical-align:middle;margin-left:6px;padding:2px 9px;background:var(--rojo);color:#fff;border-radius:999px;font:400 13px/1.5 var(--sans);letter-spacing:.02em}
+
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;padding:26px 22px 30px;gap:18px;text-align:left}
   .phone{width:min(260px,78%);transform:rotate(1.5deg)}
@@ -147,6 +164,7 @@ main.narrow{max-width:900px}
   .cta{gap:12px} .badge img{width:180px}
   .clave,.clave.wide{grid-template-columns:1fr;gap:6px}
   .chart{padding:10px 10px 12px}
+  .answer{font-size:19px} .hub li{padding:12px 12px 10px 54px} .hub li::before{left:10px}
   .cells{gap:2px} .cells span{border-width:1.5px;border-radius:4px;font-size:12px} .cells span.and{font-size:10px}
 }
 @media (prefers-reduced-motion:reduce){.plaque{transition:none}}
