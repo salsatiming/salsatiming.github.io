@@ -591,3 +591,12 @@ ${e.faq.map(([q, a]) => '- ' + q + ' ' + a).join('\n')}
 Contact: ${EMAIL}
 `);
 console.log(`built ${6 + GUIDES.length * 3} pages, 404.html, sitemap.xml, robots.txt, llms.txt for ${SITE}` + (PLAY_LIVE ? '' : ' (Google Play badge not linked yet: PLAY_LIVE = false)'));
+
+// A second, plain-text sitemap (one address per line, a format Google also accepts). Search Console kept answering
+// "couldn't fetch" for sitemap.xml, a known quirk with new github.io sites, so this gives it a fresh address to try.
+{
+  const fs = require('fs'), path = require('path');
+  const xml = fs.readFileSync(path.join(__dirname, '..', 'sitemap.xml'), 'utf8');
+  const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
+  fs.writeFileSync(path.join(__dirname, '..', 'sitemap.txt'), locs.join('\n') + '\n');
+}
