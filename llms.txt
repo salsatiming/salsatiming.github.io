@@ -6,7 +6,7 @@ Good for: salsa dancers learning to hear the 1 and the clave, conga and bongo pl
 
 Price: free download with free play, the first song and level 1 of every lesson. One in-app purchase (£2.99 / €2.99, no subscription) unlocks all six songs, every lesson level, three more feels, saved line-ups and a builder for your own song.
 
-Availability: Android app coming soon to Google Play (package app.tumbao.trainer). Web version (free part): https://salsatiming.github.io/app/
+Availability: Google Play: https://play.google.com/store/apps/details?id=app.tumbao.trainer. Web version (free part): https://salsatiming.github.io/app/
 
 ## Pages
 

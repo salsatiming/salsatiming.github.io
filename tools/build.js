@@ -37,7 +37,7 @@ const GOOGLE_VERIFY = '01O83h9JarcD9pUh4DwDqVNGx_qNes5pgRuv30nkUMs';
 // public. Empty = no counter. It is NOT added to app/ (the web version) or to privacy.html, and never to the store app.
 const CF_TOKEN = '5a7bea1e0dc9434fbf7899dbb18aad60';
 const CF_BEACON = CF_TOKEN ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CF_TOKEN}"}'></script>\n` : '';
-const PLAY_LIVE = false;
+const PLAY_LIVE = true;   // live on Google Play since 18 Dec 2026
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.tumbao.trainer';
 const EMAIL = 'myriadages.support@gmail.com';
 const UPDATED = '2026-12-17';
@@ -54,7 +54,7 @@ const T = {
     desc: 'Practise salsa timing with a real-sounding band: clave, congas, bell, bass and piano, a voice counting 1 to 8, lessons that measure your taps, and six songs. Offline, no ads. Try it free in your browser.',
     tag: 'Salsa rhythm trainer', readMore: 'Read more',
     lede: 'A salsa band you can take apart. Switch the instruments on one at a time, hear how each part sits against the clave, and practise with a voice counting the dancer’s 1 to 8.',
-    soon: 'Coming soon to Google Play',
+    soon: 'Coming soon to Google Play', getPlay: 'Get it on Google Play',
     tryWeb: 'Try it in your browser',
     tryNote: 'Free, nothing to install.',
     shotAlt: ['Free play: the count fan and the instruments of the band', 'An instrument opened: the conga tumbao, stroke by stroke', 'A song playing: the montuno section, with what to listen for', 'The lessons, with levels and stars', 'A lesson: tap with the count and see how many milliseconds early or late you were'],
@@ -101,7 +101,7 @@ const T = {
     desc: 'Practica el tiempo de la salsa con una banda que suena de verdad: clave, congas, campana, bajo y piano, una voz que cuenta del 1 al 8, lecciones que miden tus toques y seis canciones. Sin conexión y sin anuncios. Pruébala gratis en el navegador.',
     tag: 'Entrena el ritmo de la salsa', readMore: 'Sigue leyendo',
     lede: 'Una banda de salsa que puedes desarmar. Activa los instrumentos uno a uno, escucha cómo encaja cada parte con la clave y practica con una voz que cuenta del 1 al 8, como en el baile.',
-    soon: 'Muy pronto en Google Play',
+    soon: 'Muy pronto en Google Play', getPlay: 'Disponible en Google Play',
     tryWeb: 'Pruébala en el navegador',
     tryNote: 'Gratis, sin instalar nada.',
     shotAlt: ['Práctica libre: el abanico del conteo y los instrumentos de la banda', 'Un instrumento abierto: el tumbao de las congas, golpe a golpe', 'Una canción sonando: el montuno, con lo que hay que escuchar', 'Las lecciones, con niveles y estrellas', 'Una lección: toca con el conteo y mira cuántos milisegundos te adelantas o te atrasas'],
@@ -148,7 +148,7 @@ const T = {
     desc: 'Travaillez le timing de la salsa avec un vrai orchestre : clave, congas, cloche, basse et piano, une voix qui compte de 1 à 8, des leçons qui mesurent vos frappes et six chansons. Hors ligne, sans pub. Essayez-la gratuitement dans le navigateur.',
     tag: 'Coach de rythme salsa', readMore: 'Pour aller plus loin',
     lede: 'Un orchestre de salsa que l’on peut démonter. Activez les instruments un par un, écoutez comment chaque partie se place par rapport à la clave, et pratiquez avec une voix qui compte les temps du danseur, de 1 à 8.',
-    soon: 'Bientôt sur Google Play',
+    soon: 'Bientôt sur Google Play', getPlay: 'Disponible sur Google Play',
     tryWeb: 'Essayer dans le navigateur',
     tryNote: 'Gratuit, rien à installer.',
     shotAlt: ['Jeu libre : l’éventail du décompte et les instruments de l’orchestre', 'Un instrument ouvert : le tumbao des congas, coup par coup', 'Une chanson en cours : le montuno, avec ce qu’il faut écouter', 'Les leçons, avec niveaux et étoiles', 'Une leçon : frappez avec le décompte et voyez de combien de millisecondes vous étiez en avance ou en retard'],
@@ -284,7 +284,7 @@ ${CF_BEACON}</body>
 }
 function getBadge(l, u) {
   const t = T[l];
-  const badge = `<img src="${u}assets/google-play-${l}.svg" alt="Google Play" width="200" height="59">`;
+  const badge = `<img src="${u}assets/google-play-${l}.svg" alt="${esc(t.getPlay)}" width="200" height="59">`;
   return PLAY_LIVE
     ? `<a class="badge" href="${PLAY_URL}${l === 'en' ? '' : '&amp;hl=' + l}">${badge}</a>`
     : `<span class="badge soon">${badge}<span>${esc(t.soon)}</span></span>`;
