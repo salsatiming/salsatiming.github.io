@@ -63,7 +63,7 @@ const T = {
       ['Free play', 'Build the band, one part at a time', 'Clave, congas, bongó and bell, timbales, güiro, maracas, bass, piano montuno, trumpets and trombones. Mute or solo any of them, open it to see every stroke of its pattern, and set your own tempo, key and chords. Clave in 2-3 or 3-2, and dance timing On1 or On2.'],
       ['Songs', 'Six songs to dance and count to', 'Arrangements written for the app, each with its own tempo, key and sections: verse, montuno, mambo, breaks and an ending. The screen always shows which section you are in and which count you are on.'],
       ['Lessons', 'Tap along and see your timing', 'Six lessons: Meet the band, Keep the beat, Clap the clave, Find the 1, Train your ear and A whole song. Tumbao tells you how many milliseconds early or late each tap was, so you know whether you rush or drag.'],
-      ['Big count', 'The count, full screen', 'Put the stained-glass count fan on the whole screen for a class, a practice or the dance floor.'],
+      ['Big count', 'The count, full screen', 'Put the count on the whole screen as one giant number for a class, a practice or the dance floor.'],
     ],
     learnH: 'A little salsa rhythm',
     learn: [
@@ -110,7 +110,7 @@ const T = {
       ['Práctica libre', 'Arma la banda parte por parte', 'Clave, congas, bongó y campana, timbales, güiro, maracas, bajo, montuno de piano, trompetas y trombones. Silencia o deja solo cualquiera, ábrelo para ver cada golpe de su patrón y elige tempo, tonalidad y acordes. Clave en 2-3 o 3-2, y el baile en On1 u On2.'],
       ['Canciones', 'Seis canciones para bailar y contar', 'Arreglos hechos para la app, cada uno con su tempo, su tonalidad y sus secciones: verso, montuno, mambo, cortes y final. La pantalla siempre muestra en qué sección estás y en qué tiempo vas.'],
       ['Lecciones', 'Toca al ritmo y mira tu tiempo', 'Seis lecciones: Conoce la banda, Mantén el pulso, Toca la clave, Encuentra el 1, Entrena el oído y Una canción entera. Tumbao te dice cuántos milisegundos te adelantas o te atrasas en cada toque.'],
-      ['Conteo grande', 'El conteo a pantalla completa', 'Pon el abanico del conteo en toda la pantalla para una clase, un ensayo o la pista de baile.'],
+      ['Conteo grande', 'El conteo a pantalla completa', 'Pon el conteo en toda la pantalla, con un número gigante, para una clase, un ensayo o la pista de baile.'],
     ],
     learnH: 'Un poco de ritmo de salsa',
     learn: [
@@ -157,7 +157,7 @@ const T = {
       ['Jeu libre', 'Montez l’orchestre, une partie à la fois', 'Clave, congas, bongos et cloche, timbales, güiro, maracas, basse, montuno au piano, trompettes et trombones. Coupez ou isolez n’importe lequel, ouvrez-le pour voir chaque coup de son motif, et choisissez tempo, tonalité et accords. Clave en 2-3 ou 3-2, et la danse en On1 ou On2.'],
       ['Chansons', 'Six chansons pour danser et compter', 'Des arrangements écrits pour l’appli, chacun avec son tempo, sa tonalité et ses parties : couplet, montuno, mambo, breaks et fin. L’écran montre toujours dans quelle partie vous êtes et sur quel temps.'],
       ['Leçons', 'Frappez en rythme et voyez votre timing', 'Six leçons : Rencontrez l’orchestre, Garder le tempo, Frappez la clave, Trouvez le 1, Entraînez votre oreille et Une chanson entière. Tumbao vous dit de combien de millisecondes chaque frappe était en avance ou en retard.'],
-      ['Grand décompte', 'Le décompte en plein écran', 'Affichez l’éventail du décompte sur tout l’écran pour un cours, une répétition ou la piste de danse.'],
+      ['Grand décompte', 'Le décompte en plein écran', 'Affichez le décompte sur tout l’écran, en un chiffre géant, pour un cours, une répétition ou la piste de danse.'],
     ],
     learnH: 'Un peu de rythme salsa',
     learn: [
