@@ -40,7 +40,7 @@ const CF_BEACON = CF_TOKEN ? `<script defer src="https://static.cloudflareinsigh
 const PLAY_LIVE = true;   // live on Google Play since 18 Dec 2026
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.tumbao.trainer';
 const EMAIL = 'myriadages.support@gmail.com';
-const UPDATED = '2026-12-23';
+const UPDATED = '2026-12-17';
 
 const LANGS = ['en', 'es', 'fr'];
 const dir = l => l === 'en' ? '' : l + '/';
