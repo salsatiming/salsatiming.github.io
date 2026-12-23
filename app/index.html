@@ -3,7 +3,6 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="canonical" href="https://salsatiming.github.io/app/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#17303a">
 <meta name="mobile-web-app-capable" content="yes">
@@ -942,8 +941,11 @@
     .rows .more .pn{font-size:12px} .rows .more .ico{opacity:1}
     .rows .row>.more::after{content:"";position:absolute;inset:-3px -3px -7px}   /* a bigger target for the thumb */
     .rows .row:not(.on) .tile{background:none;border:2px dashed #8f8468;box-shadow:none}
-    .rows .row:not(.on) .tile .ico{display:none}
-    .rows .row:not(.on) .tile::before{content:"+";font:600 30px/1 var(--sans);color:#5d6f6c}
+    /* an empty seat keeps its instrument's picture in grey, with a small plus on the corner (Matteo, 23 Dec, after build 14) */
+    .rows .row:not(.on) .tile{position:relative;color:#8f8468}
+    .rows .row:not(.on) .tile .ico{opacity:.8}
+    .rows .row:not(.on) .tile::before{content:"+";position:absolute;right:-5px;top:-4px;width:20px;height:20px;border-radius:50%;background:var(--yeso);border:1.5px solid #5d6f6c;font:700 16px/17px var(--sans);color:#5d6f6c;text-align:center}
+    #sheetB>.tempo #tap{display:none}   /* tap tempo is gone from the tempo sheet (Matteo: useless) */
     .rows .row:not(.on)>.more{visibility:hidden}
     .rows .row:active .tile{transform:translateY(2px);box-shadow:0 1px 0 var(--tinta)}
     body.tight3[data-mode=play] .rows{gap:7px 6px} body.tight3 .rows .tile{width:48px;height:48px} body.tight3 .rows .tile .ico{width:26px;height:26px}
